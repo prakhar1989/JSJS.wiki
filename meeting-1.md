@@ -16,6 +16,8 @@ Date: 22nd Jan 2016
 #General Tips:
 
 ###Decision Points
+- decide platform, tools etc. common to everyone
+
 ######Tokenizer
 - is white space significant
 - how are string literals and comments delimited

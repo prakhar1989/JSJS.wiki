@@ -4,5 +4,5 @@ Useful Links
 - [Interesting Projects](projects)
 
 ### Meeting Notes
-- [Meeting 1](meet1)
+- [Meeting 1](meeting 1)
 

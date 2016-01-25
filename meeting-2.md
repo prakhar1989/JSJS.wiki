@@ -1,7 +1,6 @@
 #Meeting 2
 
 - HM type inference for defined types (no custom types only)
-- range function in list
 - lists can be of any type but should be homogeneous 
 - types
  - number

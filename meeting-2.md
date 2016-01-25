@@ -1,5 +1,7 @@
 #Meeting 2
 
+- general purpose language
+- ocaml-like syntax
 - HM type inference for defined types (no custom types only)
 - lists can be of any type but should be homogeneous 
 - types
@@ -10,8 +12,6 @@
  - list t
  - map(str/number/boolean -> t)
  - array maybe later
-- ocaml-like syntax
-- general purpose language
 - functional programming concepts 
  - everything is a value: immutability
  - immutable data structures using deep clone

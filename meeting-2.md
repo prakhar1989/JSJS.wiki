@@ -13,10 +13,10 @@
  - map(str/number/boolean -> t)
  - array maybe later
 - functional programming concepts 
+ - functions as first class variables
  - everything is a value: immutability
  - immutable data structures using deep clone
  - map reduce filer and more with syntactic sugar
- - functions as first class variables
 - control flow
 - expression oriented 
 - no loops only recursion

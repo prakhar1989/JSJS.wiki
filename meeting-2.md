@@ -1,0 +1,23 @@
+#Meeting 2
+
+- HM type inference for defined types (no custom types only)
+- range function in list
+- lists can be of any type but should be homogeneous 
+- types
+ - number
+ - string
+ - boolean
+- data structures
+ - list t
+ - map(str/number/boolean -> t)
+ - array maybe later
+- ocaml-like syntax
+- general purpose language
+- functional programming concepts 
+ - everything is a value: immutability
+ - immutable data structures using deep clone
+ - map reduce filer and more with syntactic sugar
+ - functions as first class variables
+- control flow
+- expression oriented 
+- no loops only recursion

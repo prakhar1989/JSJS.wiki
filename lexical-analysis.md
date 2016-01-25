@@ -11,7 +11,7 @@
 - <b>Keyword</b>: "else" or "if" or "begin" or...
 - <b>White space</b>: a non-empty sequence of blanks, newlines, and tabs
 
-###Regular Languages
+###Regular Language
 - <b>Empty String</b>: Epsilon
 - <b>Single character strings</b>: 'a', 'b', 'c'....
 - <b>Union</b>: A + B

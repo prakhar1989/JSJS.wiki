@@ -5,4 +5,5 @@ Useful Links
 
 ### Meeting Notes
 - [Meeting 1](meeting 1)
+- [Meeting 2](meeting 2)
 

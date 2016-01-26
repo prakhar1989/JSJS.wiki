@@ -18,5 +18,14 @@
 - <b>Concatenate</b>: AB
 - <b>Iteration</b>: A*
 
+###Regular Expression
+- <b>Integer</b>: 
+ - digit = '0'+'1'+'2'...'9'
+ - digits = digit.digit* or digit+ (has to have at least 1 digit)
+- <b>Identifier</b>:
+ - letter = [a-zA-Z] 
+ - identifier = letter.(digit + letter)*
+- <b>Whitespace</b>: ' '+'\n'+'\t'
+
 ###Additional Tips
 - sometimes look ahead required

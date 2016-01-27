@@ -1,5 +1,8 @@
-Syntax
-===
+### Types
+- `num`
+- `bool`
+- `string`
+- `unit`
 
 ### Variables
 ```scala
@@ -88,6 +91,11 @@ def sumlist (xs: list num) : num = {
      else { aux (total + List.hd(l), List.tl(l)); } 
   };
   aux(0, xs);
+}
+
+// printing a list
+def printlist (xs: list string) : unit = {
+  List.iter((x: string) : unit => { println(x); } , xs);
 }
 ```
 

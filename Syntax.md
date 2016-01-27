@@ -10,16 +10,16 @@ let ishappy? : bool = false;
 
 ### Operators
 ```scala
-## globals
+// globals
 ==, !=, >=, <=, >, <
 
-## num
+// num
 + , - , / , * , %, 
 
-## string
+// string
 ^ (concat)
 
-## bool
+// bool
 &&, ||, !, 
 ```
 
@@ -57,16 +57,16 @@ val iseven? = if (x % 2 == 0) then {true;} else {false;}
 
 ### Function
 ```scala
-# simple expression
+// simple expression
 def square (x: num) : num = x * x;
 
-# function multi-line
+// function multi-line
 def cube (x: num): num = {
   val sq = square(x);
   x * sq;
 }
 
-## anon
+// anon
 val sq = (x: num) : num => x * x; # equivalent to def sq (x: num) : num = x * x;
 
 val squares = List.map((x : num, y: num): num => x * x + y, [1, 2, 3, 4]);

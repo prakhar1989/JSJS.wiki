@@ -66,17 +66,28 @@ def cube (x: num): num = {
   x * sq;
 }
 
-// anon
-val sq = (x: num) : num => x * x; # equivalent to def sq (x: num) : num = x * x;
+// equivalent to def sq (x: num) : num = x * x;
+val sq = (x: num) : num => x * x;
 
 val squares = List.map((x : num, y: num): num => x * x + y, [1, 2, 3, 4]);
 
+// finding factorial
 def fact (n: int) : int = {
   if (n == 0) then { 
      1;
   } else {
      n * fact(n-1);
   } 
+}
+
+// summing a list 
+def sumlist (xs: list num) : num = {
+  val aux = (total: int, l: list num) => {
+     if (List.empty?(l)) 
+     then { total; }
+     else { aux (total + List.hd(l), List.tl(l)); } 
+  };
+  aux(0, xs);
 }
 ```
 

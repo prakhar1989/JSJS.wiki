@@ -1,7 +1,6 @@
 Syntax
 ===
 
-
 ### Variables
 ```
 let age : num = 10;
@@ -9,35 +8,58 @@ let name : string = "foobar";
 let ishappy? : bool = false;
 ```
 
+### Operators
+```
+## globals
+==, !=, >=, <=, >, <
+
+## num
++ , - , / , * , %, 
+
+## string
+^ (concat)
+
+## bool
+&&, ||, !, 
+```
+
 ### Lists
 ```
-let friends : list string = ["foo" "bar" "baz"];
-let nums : list num = [1 2 3 4];
-let lists_of_friends : list list string = [["foo"] ["bar"] ["baz"]];
+val friends : list string = ["foo" "bar" "baz"];
+val nums : list num = [1 2 3 4];
+val lists_of_friends : list list string = [["foo"] ["bar"] ["baz"]];
 ```
 
 ### Map
 ```
-let passwords : string -> num = {
+val passwords : string -> num = {
  "foo" : 1245,
  "bar" : 5567,
  "baz" : 5533
 };
 
-let students : string -> string -> num = {
+val students : string -> string -> num = {
   "foo": { "marks": 97 },
   "bar": { "marks": 23 },
   "baz": { "marks": 47 },
 }
 ```
 
+### Control-flow
+```
+val x = if (x % 2 == 0) then {true;} else {false;}
+```
+
 ### Function
 ```
-let square (x: num) : num = x * x
-let map (f: num => num) (xs: num list) : (num list) = 
-  match xs with
-  | [] -> []
-  | x :: xs -> (f x) :: map f xs
+# simple expression
+def square (x: num) : num = x * x;
+
+# function multi-line
+def cube (x: num): num = {
+  val sq = square(x);
+  x * sq;
+}
 ```
 
 - types

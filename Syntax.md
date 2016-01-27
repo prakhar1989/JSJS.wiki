@@ -6,9 +6,9 @@
 
 ### Variables
 ```scala
-let age : num = 10;
-let name : string = "foobar";
-let ishappy? : bool = false;
+val age : num = 10;
+val name : string = "foobar";
+val ishappy? : bool = false;
 ```
 
 ### Operators

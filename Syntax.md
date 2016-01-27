@@ -75,7 +75,7 @@ val sq = (x: num) : num => x * x;
 val squares = List.map((x : num, y: num): num => x * x + y, [1, 2, 3, 4]);
 
 // finding factorial
-def fact (n: int) : int = {
+def fact (n: num) : num = {
   if (n == 0) then { 
      1;
   } else {
@@ -85,7 +85,7 @@ def fact (n: int) : int = {
 
 // summing a list 
 def sumlist (xs: list num) : num = {
-  val aux = (total: int, l: list num) => {
+  val aux = (total: num, l: list num) => {
      if (List.empty?(l)) 
      then { total; }
      else { aux (total + List.hd(l), List.tl(l)); } 

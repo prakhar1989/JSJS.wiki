@@ -9,3 +9,6 @@ Useful Links
 
 ### General Tips
 - [Lexical Analysis](lexical analysis)
+
+### Language Details
+- [Syntax](syntax)

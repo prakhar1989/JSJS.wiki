@@ -5,6 +5,6 @@ Interesting project ideas by previous years students -
 - [Curve](http://www.cs.columbia.edu/~sedwards/classes/2012/w4115-fall/reports/curve.pdf) - Graphics Manipulation
 - [Dice](https://github.com/DavidWatkins/Dice) - Java, but worse [prop](http://www.cs.columbia.edu/~sedwards/classes/2015/4115-fall/reports/Dice.pdf)
 - [iCalendar](http://www.cs.columbia.edu/~sedwards/classes/2012/w4115-fall/reports/iCalendar.pdf) - Calendar Generation
-- [Web Crawling](http://www.cs.columbia.edu/~sedwards/classes/2013/w4115-fall/reports/pubCrawl.pdf) - Web Crawling language
+- [PubCrawl](http://www.cs.columbia.edu/~sedwards/classes/2013/w4115-fall/reports/pubCrawl.pdf) - Web Crawling language [code](https://github.com/mattydoincode/PLT)
 - [Superscript](http://www.cs.columbia.edu/~sedwards/classes/2015/4115-fall/reports/superscript.pdf) - Lisp! [Code](https://github.com/udaysinghcode/superscript)
 - [Threading](http://www.cs.columbia.edu/~sedwards/classes/2015/4115-fall/reports/Stitch.pdf) - Async Lang

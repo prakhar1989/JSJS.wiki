@@ -32,8 +32,8 @@ val dontcare : unit = console.log("hello world");
 val friends : list string = ["foo", "bar", "baz"];
 val nums : list num = [1, 2, 3, 4];
 val lists_of_friends : list list string = [["foo"], ["bar"], ["baz"]];
-val head = List.hd(friends);
-val rest = List.tl(friends);
+val head : string = List.hd(friends);
+val rest : list string = List.tl(friends);
 ```
 
 ### Map

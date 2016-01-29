@@ -9,6 +9,7 @@
 val age : num = 10;
 val name : string = "foobar";
 val ishappy? : bool = false;
+val dontcare : unit = console.log("hello world");
 ```
 
 ### Operators

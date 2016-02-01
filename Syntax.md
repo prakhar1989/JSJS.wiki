@@ -44,7 +44,7 @@ val passwords : string -> num = {
  "baz" : 5533
 };
 
-val students : string -> string -> num = {
+val students : string |> string -> num = {
   "foo": { "marks": 97 },
   "bar": { "marks": 23 },
   "baz": { "marks": 47 },
@@ -73,7 +73,17 @@ def cube (x: num): num = {
 // equivalent to def sq (x: num) : num = x * x;
 val sq = (x: num) : num => x * x;
 
-val squares = List.map((x : num, y: num): num => x * x + y, [1, 2, 3, 4]);
+// defining map
+def map (f: (T) -> U, l: list T): list U {
+   if (List.empty?(l)) { []; }
+   else {
+     val res = f(List.hd(l));
+     List.cons(res, map(f, List.tl(l)));
+   }
+} 
+
+// applying map
+val squares = map((x: num) : num => x * x, [1, 2, 3, 4]);
 
 // finding factorial
 def fact (n: num) : num = {

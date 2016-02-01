@@ -38,13 +38,13 @@ val rest : list string = List.tl(friends);
 
 ### Map
 ```scala
-val passwords : string -> num = {
+val passwords : <string: num> = {
  "foo" : 1245,
  "bar" : 5567,
  "baz" : 5533
 };
 
-val students : string |> string -> num = {
+val students : <string: <string: num>> = {
   "foo": { "marks": 97 },
   "bar": { "marks": 23 },
   "baz": { "marks": 47 },
@@ -71,7 +71,7 @@ def cube (x: num): num = {
 }
 
 // equivalent to def sq (x: num) : num = x * x;
-val sq = (x: num) : num => x * x;
+val sq : (num) -> num = (x: num) : num => x * x;
 
 // defining map
 def map (f: (T) -> U, l: list T): list U {
@@ -83,7 +83,7 @@ def map (f: (T) -> U, l: list T): list U {
 } 
 
 // applying map
-val squares = map((x: num) : num => x * x, [1, 2, 3, 4]);
+val squares : list num = map((x: num) : num => x * x, [1, 2, 3, 4]);
 
 // finding factorial
 def fact (n: num) : num = {

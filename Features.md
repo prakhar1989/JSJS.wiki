@@ -8,7 +8,7 @@ A general purpose strongly-typed functional language for the web
 Feature|Exists in JS?|What we plan to add| What we'll skip
 ---|---|--- | --- | ---- | ----
 Type Safety | :x: | Strong types | Type inference
-Immutable values | :x: | No variables - everything is a value | NA
+Immutable values | :white_check_mark: ES6 only | No variables - everything is a value | NA
 Immutable Data Structures | :x: | Lists and Maps | Arrays and Sets
 Polymorphic Types | :x: | Polymorphism for in-built types | User-defined types
 Functions as first-class objects | :white_check_mark: | Syntactic sugar | NA

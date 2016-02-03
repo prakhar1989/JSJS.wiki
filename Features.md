@@ -4,9 +4,6 @@ JSJS
 A general purpose strongly-typed functional language for the web
 
 #### Features
-:white_check_mark: - Exists in JS, 
-:x: - Doesn't exist in JS
-
 
 Feature|Exists in JS?|What we plan to add| What we'll skip
 ---|---|--- | --- | ---- | ----

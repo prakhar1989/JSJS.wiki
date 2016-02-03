@@ -1,6 +1,9 @@
 Welcome to the PLT wiki!
 
-Useful Links
+### Language Details
+- [Syntax](syntax)
+
+### Inspiration
 - [Interesting Projects](projects)
 
 ### Meeting Notes
@@ -10,5 +13,3 @@ Useful Links
 ### General Tips
 - [Lexical Analysis](lexical analysis)
 
-### Language Details
-- [Syntax](syntax)

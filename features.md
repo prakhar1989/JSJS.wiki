@@ -1,8 +1,6 @@
 JSJS
 ====
 
-#### What?
-
 A general purpose strongly-typed functional language for the web
 
 #### Features

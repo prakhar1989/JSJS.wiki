@@ -13,7 +13,7 @@ Immutable Data Structures | :x: | Lists and Maps | Arrays and Sets
 Polymorphic Types | :x: | Polymorphism for in-built types | User-defined types
 Functions as first-class objects | :white_check_mark: | Syntactic sugar | NA
 Compiles down to JS | NA | Support for both Node and browser | NA
-Namespaces | :x: in browser, :white_check_mark: in browser | top level namespaces | Nested, circular dependancies
+Namespaces | :x: in browser, :white_check_mark: in node | top level namespaces | Nested, circular dependancies
 
 #### Inspired by
 - OCaml

@@ -2,6 +2,7 @@ Welcome to the PLT wiki!
 
 ### Language Details
 - [Syntax](syntax)
+- [Features](features)
 
 ### Inspiration
 - [Interesting Projects](projects)

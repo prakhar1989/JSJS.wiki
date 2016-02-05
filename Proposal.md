@@ -51,3 +51,9 @@ unit | ()
 | Logical OR | a \|\| b | bool |
 | Logical NOT | !a | bool |
 | Concat | ^ | string | 
+
+#### Functions
+
+| Function type | Syntax | 
+|--------------|--------|
+| Function expression | ``` def square (x: num) : num = x * x;``` | 

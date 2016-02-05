@@ -1,4 +1,4 @@
-# 99 bottles of beer
+## 99 bottles of beer
 ```scala
 def ninetyNineBottles (): unit = {
    val toString(x:num) : string = {
@@ -23,7 +23,7 @@ def ninetyNineBottles (): unit = {
 }
 ```
 
-# GCD, using euclid's algorithm
+## GCD, using euclid's algorithm
 ```scala
 def gcd (a:num, b:num):bool = {
    if(a==b) 

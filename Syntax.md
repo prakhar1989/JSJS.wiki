@@ -75,7 +75,8 @@ val sq : (num) -> num = (x: num) : num => x * x;
 
 // defining map
 def map (f: (T) -> U, l: list T): list U {
-   if (List.empty?(l)) { []; }
+   if (List.empty?(l)) 
+   then { []; }
    else {
      val res = f(List.hd(l));
      List.cons(res, map(f, List.tl(l)));

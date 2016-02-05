@@ -5,6 +5,7 @@ Welcome to the PLT wiki!
 - [Features](features)
 - [Proposal](proposal)
 - [Proposal - Bahul](proposal-bahul)
+- [Proposal - Gaurang](proposal-gaurang)
 
 ### Inspiration
 - [Interesting Projects](projects)

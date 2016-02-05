@@ -9,6 +9,10 @@ JSJS
 
 ---
 
+### Description
+
+JSJS is a strongly typed language for the web. Taking inspiration from languages such Scala, TypeScript and OCaml, the goal of JSJS is to enable programmers to write type-safe, correct and robust code that compiles down to Javascript. Our target users are programmers who like functional nature of Javascript but want the safety and guarantees that come with a statically typed language without sacrificing its ubiquity.
+
 ### Motivation
 
 >  Any application that can be written in JavaScript, will eventually be written in JavaScript - Jeff Atwood

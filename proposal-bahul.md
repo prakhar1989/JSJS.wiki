@@ -42,8 +42,11 @@ Operation | Description
 ```List.length([1, 2, 3, 4, 5, 6])``` | Returns the length of the list |
 
 #### Map
+
+#####Map Declaration
+- Maps can have keys of type num, bool and string.
+- Keys have to be homogeneous.
 ```scala
-// Map Declaration:
 val passwords : <string: num> = {
  "foo" : 1245,
  "bar" : 5567,
@@ -57,6 +60,7 @@ val students : <string: <string: num>> = {
   "baz": { "marks": 47 },
 };
 
+```
 // Map Functions
 val foo = Map.get(passwords, "foo");
 val foo = Map.set(passwords, "foo", 12345); 

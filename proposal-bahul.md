@@ -1,0 +1,50 @@
+## Lexical Conventions
+
+### Reserved Keywords
+
+| Name | Function | 
+|---------|-----------|
+
+
+### Data Types
+
+Data Types| Example | Declaration |
+----------| --------| ----------- |
+num | 42, -42, 4.2, -0.00042 | ``` val a : num = 42; ```
+bool | true, false| ``` val isAwesome? : bool = true;```
+string | "jsjs", "is", "the", "best", "!!!" | ``` val name : string = "jsjs";```
+unit | () | :x: |
+
+### Operators 
+
+| Operator Name | Syntax | Applicable Data Types|
+|--------------|--------|----------------------|
+| Assignment | `a = b` | num, bool, string |
+| Integer Arithmetic | `a + b, a - b, a * b, a / b` | num |
+| Modulo | `a % b` | num |
+| Equal to | `a == b` | num, bool, string |
+| Not Equal to | `a != b` | num, bool, string |
+| Comparison | `a <= b, a < b, a >= b, a > b` | num, bool, string | 
+| Logical AND | `a && b`  | bool |
+| Logical OR | `a \|\| b` | bool |
+| Logical NOT | `!a` | bool |
+| Concat | `a ^ b` | string | 
+
+### Data Structures
+
+#### List 
+
+Operation | Description |
+--------- | ----------- | 
+Declaration | ```val names : list string = ["foo", "bar", "baz"];``` </br> ```val |
+ 
+
+#### Map
+
+#### Reserved Keywords
+
+jsjs has a set of reserved keywords, which cannot be used as identifiers. Superscript
+also comes with built­-in functions which generate specific Javascript code when invoked. It also
+has a standard library, written in jsjs, which is automatically imported (concatenated into
+the beginning of any user ­defined code).
+

@@ -13,10 +13,11 @@ def ninetyNineBottles (): unit = {
          println( "No more bottles of beer on the wall, no more bottles of beer." );
          println( "Go to the store and buy some more, 99 bottles of beer on the wall." );   
       } 
-      else
+      else {
          println( num.toString() ^ "bottle of beer on the wall, " ^ num.toString() ^  bottle of beer." );
          println( "Take one down and pass it around, " ^ (num - 1).toString() ^  bottle of beer on the wall." );
          nintetyNine(x-1);
+      }
    }
 
    ninetyNine(99);
@@ -32,5 +33,6 @@ def gcd (a:num, b:num):bool = {
       if(a>b)
       then { gcd((a-b),b); }
       else { gcd((b-a), a); }
+   }
 }
 ```

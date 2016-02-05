@@ -1,10 +1,10 @@
 JSJS
 ====
 
-**J**ain Bahul        | Language Guru 
-**S**rivastav Prakhar | Manager
-**J**ain Ayush,       | Tester
-**S**adekar Gaurang   | System Architect
+**J**ain Bahul        | Language Guru <br/>
+**S**rivastav Prakhar | Manager <br/>
+**J**ain Ayush,       | Tester <br/>
+**S**adekar Gaurang   | System Architect <br/>
 
 
 ### Description

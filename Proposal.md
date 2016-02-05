@@ -23,6 +23,8 @@ The members of this group, however, believe that Javascript is an incredibly pow
 
 As a language Javascript is quite interesting. With features such as closures, functions as first class objects, asynchronous programming via callbacks and a prototype based system, Javascript can definitely be touted as a modern language. On the other hand, JS is infamous for weird object rules, global name definitions. The fact that one of the most popular books on JS is titled "Javascript: The Good Parts" indicates the warts in the language.
 
+Our goal with **JS** is to create a functional language that has features such as type safety and immutability but at the same time can be used where Javascript runs.
+
 Despite Javascript treating functions as first class objects, Javascript is typically used as an imperative programming language. Its lack of structure has encouraged programmers to think of Javascript objects in terms of state, instead of attempting to transform data. Javascript is a product of rapid evolution, and thus for many people from the functional programming school of thought, it seems broken. Although its core library is small, Javascript’s weak typing and object construction system create a broken mix, where functions are first class, yet objects are used imperatively.
 
 ### Lexical Conventions

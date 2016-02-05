@@ -44,27 +44,31 @@ Operation | Description
 #### Map
 
 #####Map Declaration
-- Maps can have keys of type num, bool and string.
-- Keys have to be homogeneous.
 ```scala
+// creates a map with key of string type and value of num type.
 val passwords : <string: num> = {
  "foo" : 1245,
  "bar" : 5567,
  "baz" : 5533
 };
 
-// Map of Maps:
+// creates a map of key string type and value being another map that has key of string type and value of num type.
 val students : <string: <string: num>> = {
   "foo": { "marks": 97 },
   "bar": { "marks": 23 },
   "baz": { "marks": 47 },
 };
-
 ```
-// Map Functions
+
+####Map Functions
+```scala
+// Returns value associated with key = "foo" in map named passwords
 val foo = Map.get(passwords, "foo");
+
+// Sets the value of field "foo" as 12345  in map named passwords
 val foo = Map.set(passwords, "foo", 12345); 
 ```
+
 #### Reserved Keywords
 
 jsjs has a set of reserved keywords, which cannot be used as identifiers. Superscript

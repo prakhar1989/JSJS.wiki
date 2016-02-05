@@ -41,11 +41,26 @@ Operation | Description
 ```List.tl([1, 2, 3, 4, 5, 6])``` | Returns the list without the head of the list |
 ```List.length([1, 2, 3, 4, 5, 6])``` | Returns the length of the list |
 
-
 #### Map
-Operation | Syntax | Description
---------- | ------ | -----------
+```scala
+# Map Declaration:
+val passwords : <string: num> = {
+ "foo" : 1245,
+ "bar" : 5567,
+ "baz" : 5533
+};
 
+# Map of maps:
+val students : <string: <string: num>> = {
+  "foo": { "marks": 97 },
+  "bar": { "marks": 23 },
+  "baz": { "marks": 47 },
+};
+
+# Map Functions
+val foo = Map.get(passwords, "foo");
+val foo = Map.set(passwords, "foo", 12345); 
+```
 #### Reserved Keywords
 
 jsjs has a set of reserved keywords, which cannot be used as identifiers. Superscript

@@ -21,4 +21,27 @@ As a language Javascript is quite interesting. With features such as closures, f
 
 Despite Javascript treating functions as first class objects, Javascript is typically used as an imperative programming language. Its lack of structure has encouraged programmers to think of Javascript objects in terms of state, instead of attempting to transform data. Javascript is a product of rapid evolution, and thus for many people from the functional programming school of thought, it seems broken. Although its core library is small, Javascript’s weak typing and object construction system create a broken mix, where functions are first class, yet objects are used imperatively.
 
-### 
+### Lexical Conventions
+
+#### Data Types
+
+Data Types|Example
+----------|----------
+num | 42, -42, 4.2, -0.00042
+bool | true, false
+string | "jsjs", "is", "the", "best", "!!!"
+unit | ()
+
+#### Operators 
+
+| Operator Name | Syntax | Applicable Data Types|
+|--------------|--------|----------------------|
+| Integer Arithmetic | a + b, a - b, a * b, a / b | num |
+| Modulo | a % b | num |
+| Equal to | a == b | num, bool, string |
+| Not Equal to | a != b | num, bool, string |
+| Comparison | a <= b, a < b, a >= b, a > b | num, bool, string | 
+| Logical AND | a && b  | bool |
+| Logical OR | a \|\| b | bool |
+| Logical NOT | !a | bool |
+| Concat | ^ | string | 

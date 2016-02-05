@@ -37,9 +37,10 @@ unit | () | :x: |
 Operation | Description
 --------- | ------ |
 ```val names : list string = ["foo", "bar", "baz"];``` <br> ```val nums : list num = [1, 2, 3, 4];``` <br> ``` val friends_list : list list string = [["foo"], ["bar"], ["baz"]]; ``` | ... |
-```val head : string = List.hd([1, 2, 3, 4, 5, 6])``` | Returns the first element of the list | 
-```val tail : string = List.tl([1, 2, 3, 4, 5, 6])``` | Returns the list without the head of the list |
-```val length : num = List.length([1, 2, 3, 4, 5, 6])``` | Returns the length of the list |
+```List.hd([1, 2, 3, 4, 5, 6])``` | Returns the first element of the list | 
+```List.tl([1, 2, 3, 4, 5, 6])``` | Returns the list without the head of the list |
+```List.length([1, 2, 3, 4, 5, 6])``` | Returns the length of the list |
+
 
 #### Map
 Operation | Syntax | Description

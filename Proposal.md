@@ -15,7 +15,7 @@ JSJS is a strongly typed language for the web. Taking inspiration from languages
 
 ### Motivation
 
->  Any application that can be written in JavaScript, will eventually be written in JavaScript - Jeff Atwood
+> *Any application that can be written in JavaScript, will eventually be written in JavaScript* - **Jeff Atwood**
 
 Javascript is the *lingua franca* of the web. With its humble beginnings in engine of the browser, Javascript has slowly and steadily has gained wide adoption across the developer community at large. Famed to have gone from conception to a working implementation in just 10 days, Javascript now runs on everything - from massive servers to even the smallest raspberry pi. However, javascript's massive success has often been met with wide bewilderment (even disdain in some cases) from developers.
 

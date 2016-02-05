@@ -1,14 +1,4 @@
-```scala
-def gcd (a:num, b:num):bool = {
-   if(a==b) 
-   then {a} 
-   else {
-      if(a>b)
-      then { gcd((a-b),b); }
-      else { gcd((b-a), a); }
-}
-```
-
+# 99 bottles of beer
 ```scala
 def ninetyNineBottles (): unit = {
    val toString(x:num) : string = {
@@ -33,3 +23,14 @@ def ninetyNineBottles (): unit = {
 }
 ```
 
+# GCD, using euclid's algorithm
+```scala
+def gcd (a:num, b:num):bool = {
+   if(a==b) 
+   then {a} 
+   else {
+      if(a>b)
+      then { gcd((a-b),b); }
+      else { gcd((b-a), a); }
+}
+```

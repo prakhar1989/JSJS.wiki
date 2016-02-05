@@ -43,21 +43,21 @@ Operation | Description
 
 #### Map
 ```scala
-# Map Declaration:
+// Map Declaration:
 val passwords : <string: num> = {
  "foo" : 1245,
  "bar" : 5567,
  "baz" : 5533
 };
 
-# Map of maps:
+// Map of Maps:
 val students : <string: <string: num>> = {
   "foo": { "marks": 97 },
   "bar": { "marks": 23 },
   "baz": { "marks": 47 },
 };
 
-# Map Functions
+// Map Functions
 val foo = Map.get(passwords, "foo");
 val foo = Map.set(passwords, "foo", 12345); 
 ```

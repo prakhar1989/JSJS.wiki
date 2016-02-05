@@ -4,6 +4,7 @@ Welcome to the PLT wiki!
 - [Syntax](syntax)
 - [Features](features)
 - [Proposal](proposal)
+- [Proposal - Bahul](proposal-bahul)
 
 ### Inspiration
 - [Interesting Projects](projects)

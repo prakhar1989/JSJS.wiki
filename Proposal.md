@@ -54,6 +54,27 @@ unit | ()
 
 #### Functions
 
-| Function type | Syntax | 
-|--------------|--------|
-| Function expression | ``` def square (x: num) : num = x * x;``` | 
+##### Function Expressions
+```scala 
+def square (x: num) : num = x * x;
+```
+
+##### Multi-line functions
+```scala
+// function multi-line
+def cube (x: num): num = {
+  val sq = square(x);
+  x * sq;
+}
+```
+
+##### Functions as values
+```scala
+// equivalent to def sq (x: num) : num = x * x;
+val sq : (num) -> num = (x: num) : num => x * x;
+```
+
+##### Function application
+```scala
+val squares : list num = map((x: num) : num => x * x, [1, 2, 3, 4]);
+```

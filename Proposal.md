@@ -1,6 +1,6 @@
 JSJS
 ====
-*A general purpose strongly typed programming language for the web*
+*A general purpose, strongly typed programming language for the web*
 
 **J**ain Bahul        | Language Guru <br/>
 **S**rivastav Prakhar | Manager <br/>

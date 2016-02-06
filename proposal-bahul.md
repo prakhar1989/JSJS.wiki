@@ -1,11 +1,5 @@
 ## Lexical Conventions
 
-### Reserved Keywords
-
-| Name | Function | 
-|---------|-----------|
-
-
 ### Primitive Data Types
 
 Data Types| Example | Declaration |
@@ -13,7 +7,7 @@ Data Types| Example | Declaration |
 num | `42, -42, 4.2, -0.00042` | ``` val a : num = 42; ```
 bool | `true, false` | ``` val isAwesome? : bool = true;```
 string | `"jsjs", "is", "the", "best", "!!!\n"` | ``` val name : string = "jsjs";```
-unit | `unit` | ```val dontcare : unit = println("Hello World!!!") |
+unit | `unit` | ```val dontcare : unit = println("Hello World!!!")``` |
 
 ### Operators 
 

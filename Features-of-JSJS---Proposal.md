@@ -16,7 +16,7 @@ We will also provide a Unit type, to allow for side-effects such as printing and
 
 * **Immutable Data Structures**<br/>
 An immutable or persistent data structure is one in which previous versions of the data structure are preserved when it is modified. Immutable data structures make programs more robust and easy to reason about. Data structures in JavaScript are completely mutable.  
-JSJS will provide immutable implementations for Lists and Maps in the language, with a standard library for functions like `List.head` and `List.tail`, and `Map.get` and `Map.set`. 
+JSJS will provide immutable implementations for Lists and Maps in the language, with a standard library for functions like `List.hd` and `List.tl`, and `Map.get` and `Map.set`. 
 
 * **Polymorphic Types** <br/>
 Support for polymorphic types is another fundamental feature of functional programming. This allows functions to take arguments of generic types and perform some operation on them, without the function being required to explicitly know the underlying types of the argument. For eg., we can have a function that takes as an argument a list of any type, and performs some operation on it. This function can work with both lists of numbers and lists of strings. JSJS will support polymorphic types for the built-in `List` and `Map` data structures.

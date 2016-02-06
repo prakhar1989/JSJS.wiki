@@ -33,14 +33,29 @@ unit | () | :x: |
 ### Data Structures
 
 #### List 
+##### List Declaration
+```scala
+// List of strings
+val names : list string = ["foo", "bar", "baz"];
 
-Operation | Description
---------- | ------ |
-```val names : list string = ["foo", "bar", "baz"];``` <br> ```val nums : list num = [1, 2, 3, 4];``` <br> ``` val friends_list : list list string = [["foo"], ["bar"], ["baz"]]; ``` | ... |
-```List.hd([1, 2, 3, 4, 5, 6])``` | Returns the first element of the list | 
-```List.tl([1, 2, 3, 4, 5, 6])``` | Returns the list without the head of the list |
-```List.length([1, 2, 3, 4, 5, 6])``` | Returns the length of the list |
+// List of nums
+val nums : list num = [1, 2, 3, 4];
 
+// List of lists of string
+val friends_list : list list string = [["foo"], ["bar"], ["baz"]];
+```
+
+### List Functions
+```scala
+// Returns the first element of the list
+List.hd([1, 2, 3, 4, 5, 6])
+
+// Returns the list without the head of the list
+List.tl([1, 2, 3, 4, 5, 6])
+
+// Returns the length of the list
+List.length([1, 2, 3, 4, 5, 6])
+```
 #### Map
 
 #####Map Declaration
@@ -52,7 +67,8 @@ val passwords : <string: num> = {
  "baz" : 5533
 };
 
-// creates a map of key string type and value being another map that has key of string type and value of num type.
+// creates a map of key string type and value being another map 
+// that has key of string type and value of num type.
 val students : <string: <string: num>> = {
   "foo": { "marks": 97 },
   "bar": { "marks": 23 },
@@ -60,12 +76,12 @@ val students : <string: <string: num>> = {
 };
 ```
 
-####Map Functions
+#####Map Functions
 ```scala
 // Returns value associated with key = "foo" in map named passwords
 val foo = Map.get(passwords, "foo");
 
-// Sets the value of field "foo" as 12345  in map named passwords
+// Sets the value of field "foo" as 12345 in map named passwords
 val foo = Map.set(passwords, "foo", 12345); 
 ```
 

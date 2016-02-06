@@ -136,7 +136,19 @@ def cube (x: num): num = {
 val sq : (num) -> num = (x: num) : num => x * x;
 ```
 
-##### Function application
+##### Anonymous Functions
 ```scala
 val squares : list num = map((x: num) : num => x * x, [1, 2, 3, 4]);
+```
+
+##### Polymorphic Functions
+```scala
+def map (f: (T) -> U, l: list T): list U {
+   if (List.empty?(l)) 
+   then { []; }
+   else {
+     val res = f(List.hd(l));
+     List.cons(res, map(f, List.tl(l)));
+   }
+} 
 ```

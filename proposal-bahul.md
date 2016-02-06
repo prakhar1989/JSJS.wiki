@@ -35,8 +35,8 @@ unit | `unit` | ```val dontcare : unit = println("Hello World!!!") |
 #### List 
 
 ##### List Type Declaration
-- The **list** keyword is used to declare a list
-- The type of a variable containing a list is written as: `list : <type of the element of the list>`
+- The **list** keyword is used to declare the type of a list
+- Type declaration for a list: `a : list -element type-`
 
 ##### List Declaration
 ```scala
@@ -65,8 +65,7 @@ val length : num = List.length([1, 2, 3, 4, 5, 6])
 
 ##### Map Type Declaration
 - The **<>** construct is used to declare a map
-- The type of a variable containing a list is written as: `*variable name* : list *type of the element of the list*`
-
+- Map Type Declaration: `a : <-key type-, -value type->`
 
 #####Map Declaration
 ```scala
@@ -77,7 +76,7 @@ val passwords : <string: num> = {
  "baz" : 5533
 };
 
-// creates a map of key string type and value being another map 
+// creates a map with key of string type and value being another map 
 // that has key of string type and value of num type.
 val students : <string: <string: num>> = {
   "foo": { "marks": 97 },
@@ -94,11 +93,3 @@ val foo = Map.get(passwords, "foo");
 // Sets the value of field "foo" as 12345 in map named passwords
 val foo = Map.set(passwords, "foo", 12345); 
 ```
-
-#### Reserved Keywords
-
-jsjs has a set of reserved keywords, which cannot be used as identifiers. Superscript
-also comes with built­-in functions which generate specific Javascript code when invoked. It also
-has a standard library, written in jsjs, which is automatically imported (concatenated into
-the beginning of any user ­defined code).
-

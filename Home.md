@@ -2,10 +2,8 @@ Welcome to the PLT wiki!
 
 ### Language Details
 - [Syntax](syntax)
-- [JSJS vs JavaScript](features)
-- [Features of JSJS](jsjs-features)
 - [Proposal](proposal)
-- [Proposal - Bahul](proposal-bahul)
+- [Features](features)
 - [Example programs](Examples)
 
 ### Inspiration

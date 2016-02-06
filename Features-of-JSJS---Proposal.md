@@ -11,11 +11,11 @@ One of the hallmarks of functional programming is immutability of all values use
 Javascript is an imperative language, where state can be changed and variables can be reassigned with new values. JSJS will have no concept of variables and all assignments will be treated as values, and hence cannot be changed or reassigned during the running of the program. We have chosen the keyword `val` for assigning values to identifiers to express the concept of all values being immutable more emphatically.
 
 * **Everything is an Expression**<br/>
-Every statement in JSJS will be an expression that evaluates to a result of some type, exactly like in OCaml.
+Every statement in JSJS is an expression that evaluates to a result of some type, exactly like in OCaml.
 We will also provide a Unit type, to allow for side-effects such as printing and logging which don't evaluate to an explicit return type.
 
 * **Immutable Data Structures**<br/>
-An immutable or persistent data structure is one in which previous versions of the data structure are preserved when it is modified. Immutable data structures make programs more robust and easy to reason about. Data structures in JavaScript are completely mutable
+An immutable or persistent data structure is one in which previous versions of the data structure are preserved when it is modified. Immutable data structures make programs more robust and easy to reason about. Data structures in JavaScript are completely mutable.  
 JSJS will provide immutable implementations for Lists and Maps in the language, with a standard library for functions like `List.head` and `List.tail`, and `Map.get` and `Map.set`. 
 
 * **Polymorphic Types** <br/>

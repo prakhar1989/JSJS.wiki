@@ -26,7 +26,6 @@ def ninetyNineBottles (): unit = {
          }
       }
    }
-```
    ninetyNine(99);
 }
 ```

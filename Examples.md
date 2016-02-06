@@ -14,19 +14,19 @@ def ninetyNineBottles (): unit = {
          println( "Go to the store and buy some more, 99 bottles of beer on the wall." );   
       } 
       else {
-         println( toStr(num) ^ "bottle of beer on the wall, " ^ toStr(num) ^  bottle of beer." );
+         println( toStr(num) ^ "bottle of beer on the wall, " ^ toStr(num) ^  " bottle of beer." );
          if(x==2)
          then {
-            println( "Take one down and pass it around, " ^ toStr(num - 1) ^  bottle of beer on the wall." );
+            println( "Take one down and pass it around, " ^ toStr(num - 1) ^ " bottle of beer on the wall." );
             nintetyNine(x-1);
          }
          else{
-            println( "Take one down and pass it around, " ^ toStr(num - 1) ^  bottles of beer on the wall." );
+            println( "Take one down and pass it around, " ^ toStr(num - 1) ^ " bottles of beer on the wall." );
             nintetyNine(x-1);
          }
       }
    }
-
+```
    ninetyNine(99);
 }
 ```

@@ -2,8 +2,8 @@
 
 * **Strong Type Safety:**<br/>
 JavaScript is a dynamically typed language, with no real notion of type safety. A variable in JavaScript can be assigned to data of any type and this assignment can be changed through the course of the program.
-JSJS is be a strongly typed language with static type checking, like OCaml. Types will not be inferred as in OCaml, so the types must be explicitly stated while declaring values and defining functions.
-A strong type system is described as one in which there is no possibility of an unchecked runtime type error and does not permit any implicit type conversion for operations at runtime.
+JSJS is be a strongly typed language with static type checking, like OCaml. Types will not be inferred, so the types must be explicitly stated while declaring values and defining functions.  
+A **strong type system** is described as one in which there is no possibility of an unchecked runtime type error and does not permit any implicit type conversion for operations at runtime.   
 Since JSJS compiles down to JavaScript, which is a dynamically typed language, types in JSJS merely act as annotations for type safety and will be erased during generation of the JavaScript code.
 
 * **Immutable Values**<br/>

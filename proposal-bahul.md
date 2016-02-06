@@ -26,7 +26,7 @@ unit | () | :x: |
 | Not Equal to | `a != b` | num, bool, string |
 | Comparison | `a <= b, a < b, a >= b, a > b` | num, bool, string | 
 | Logical AND | `a && b`  | bool |
-| Logical OR | `a \|\| b` | bool |
+| Logical OR | `a || b` | bool |
 | Logical NOT | `!a` | bool |
 | Concat | `a ^ b` | string | 
 

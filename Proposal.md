@@ -40,13 +40,13 @@ In conclusion, we believe that JSJS's list of features and Javascript's ubiquity
 | Values | Type Declaration | Description | 
 | ------ | ---------------- | ----------- |
 | Any | `a : T` <br> `a : U` | where T and U can be any of the types given below
-| Number | `a : num` | |
-| Logic Values | `a : bool` | | 
-| String | `a : string` | |
-| Unit | `a : unit` | |
+| Number | `a : num` | where num represents the type for Numbers |
+| Logic Values | `a : bool` | where bool represents the type for Logical values like true and false | 
+| String | `a : string` | where string represents the type for string literals |
+| Unit | `a : unit` | used for dealing with side-effects |
 | List | `a : list T` | where T is type of elements of the list |
 | Map | `a : <T : U>` | where T is type of the key and U is type of the value |
-| Function | `a : (T, T, ..) -> U` | where T is type of the arguments taken by the function and U is the return type of the function |
+| Function | `a : (T1, T2, ..) -> U` | where T1, T2,... are the types of the arguments taken by the function and U is the return type of the function |
 
 ### Primitive Data Types
 

@@ -45,7 +45,7 @@ val nums : list num = [1, 2, 3, 4];
 val friends_list : list list string = [["foo"], ["bar"], ["baz"]];
 ```
 
-### List Functions
+##### List Functions
 ```scala
 // Returns the first element of the list
 val head : num = List.hd([1, 2, 3, 4, 5, 6])

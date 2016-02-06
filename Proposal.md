@@ -27,30 +27,92 @@ Our goal with **JSJS** is to create a functional language that has features such
 
 In conclusion, we believe that JSJS's list of features and Javascript's ubiquity is a deadly combination that make it compelling tool for programmers.
 
-### Lexical Conventions
+## Lexical Conventions
 
-#### Data Types
+### Reserved Keywords
 
-Data Types|Example
-----------|----------
-num | 42, -42, 4.2, -0.00042
-bool | true, false
-string | "jsjs", "is", "the", "best", "!!!"
-unit | ()
+| Name | Function | 
+|---------|-----------|
 
-#### Operators 
+
+### Data Types
+
+Data Types| Example | Declaration |
+----------| --------| ----------- |
+num | 42, -42, 4.2, -0.00042 | ``` val a : num = 42; ```
+bool | true, false| ``` val isAwesome? : bool = true;```
+string | "jsjs", "is", "the", "best", "!!!" | ``` val name : string = "jsjs";```
+unit | () | :x: |
+
+### Operators 
 
 | Operator Name | Syntax | Applicable Data Types|
 |--------------|--------|----------------------|
-| Integer Arithmetic | a + b, a - b, a * b, a / b | num |
-| Modulo | a % b | num |
-| Equal to | a == b | num, bool, string |
-| Not Equal to | a != b | num, bool, string |
-| Comparison | a <= b, a < b, a >= b, a > b | num, bool, string | 
-| Logical AND | a && b  | bool |
-| Logical OR | a \|\| b | bool |
-| Logical NOT | !a | bool |
-| Concat | ^ | string | 
+| Assignment | `a = b` | num, bool, string |
+| Integer Arithmetic | `a + b, a - b, a * b, a / b` | num |
+| Modulo | `a % b` | num |
+| Equal to | `a == b` | num, bool, string |
+| Not Equal to | `a != b` | num, bool, string |
+| Comparison | `a <= b, a < b, a >= b, a > b` | num, bool, string | 
+| Logical AND | `a && b`  | bool |
+| Logical OR | `a || b` | bool |
+| Logical NOT | `!a` | bool |
+| Concat | `a ^ b` | string | 
+
+### Data Structures
+
+#### List 
+##### List Declaration
+```scala
+// List of strings
+val names : list string = ["foo", "bar", "baz"];
+
+// List of nums
+val nums : list num = [1, 2, 3, 4];
+
+// List of lists of string
+val friends_list : list list string = [["foo"], ["bar"], ["baz"]];
+```
+
+##### List Functions
+```scala
+// Returns the first element of the list
+val head : num = List.hd([1, 2, 3, 4, 5, 6])
+
+// Returns the list without the head of the list
+val tail : list num = List.tl([1, 2, 3, 4, 5, 6])
+
+// Returns the length of the list
+val length : num = List.length([1, 2, 3, 4, 5, 6])
+```
+#### Map
+
+#####Map Declaration
+```scala
+// creates a map with key of string type and value of num type.
+val passwords : <string: num> = {
+ "foo" : 1245,
+ "bar" : 5567,
+ "baz" : 5533
+};
+
+// creates a map of key string type and value being another map 
+// that has key of string type and value of num type.
+val students : <string: <string: num>> = {
+  "foo": { "marks": 97 },
+  "bar": { "marks": 23 },
+  "baz": { "marks": 47 },
+};
+```
+
+#####Map Functions
+```scala
+// Returns value associated with key = "foo" in map named passwords
+val foo = Map.get(passwords, "foo");
+
+// Sets the value of field "foo" as 12345 in map named passwords
+val foo = Map.set(passwords, "foo", 12345); 
+```
 
 #### Functions
 

@@ -43,17 +43,8 @@ def gcd (a:num, b:num):bool = {
 }
 ```
 
-## Sort.
+## Merge Sort
 ```scala
-def mergeSort (a : list num) : list num = {
-   val size = List.size(a);
-   if (size == 0 || size == 1) 
-   then { a; }
-   else { 
-      merge(split(a, 0, n/2), split(a, n/2+1, size-1));
-   }
-}
-
 def merge (a : list num, b : list num) = {
    if(List.hd(a) < List.hd(b))
    then { List.cons(List.hd(a), merge(List.tl(a), b); }
@@ -67,6 +58,15 @@ def split (a : list num, start : num, end : num) : list num = {
       if (end == -1)
       then { a; }
       else { List.cons(List.hd(a), split(List.tl(a), start, end-1)); }
+   }
+}
+
+def mergeSort (a : list num) : list num = {
+   val size = List.size(a);
+   if (size == 0 || size == 1) 
+   then { a; }
+   else { 
+      merge(split(a, 0, n/2), split(a, n/2+1, size-1));
    }
 }
 ```

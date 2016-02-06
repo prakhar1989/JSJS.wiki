@@ -48,13 +48,13 @@ val friends_list : list list string = [["foo"], ["bar"], ["baz"]];
 ### List Functions
 ```scala
 // Returns the first element of the list
-List.hd([1, 2, 3, 4, 5, 6])
+val head : num = List.hd([1, 2, 3, 4, 5, 6])
 
 // Returns the list without the head of the list
-List.tl([1, 2, 3, 4, 5, 6])
+val tail : list num = List.tl([1, 2, 3, 4, 5, 6])
 
 // Returns the length of the list
-List.length([1, 2, 3, 4, 5, 6])
+val length : num = List.length([1, 2, 3, 4, 5, 6])
 ```
 #### Map
 

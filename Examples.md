@@ -1,7 +1,7 @@
 ## 99 bottles of beer
 ```scala
 def ninetyNineBottles (): unit = {
-   val toString(x:num) : string = {
+   val toStr(x:num) : string = {
       if (num == 0)
       then { "No More"; }
       else { num.toString(); }

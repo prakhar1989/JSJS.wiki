@@ -40,7 +40,9 @@ In conclusion, we believe that JSJS's list of features and Javascript's ubiquity
 
 | Name | Function | 
 |---------|-----------|
-
+| Keywords | `if`, `else`, `then`, `num`, `string`, `bool`, `var`, `def`, `list`, `true`, `false` |
+| Comments | Single line comments - `// this is a comment` |
+| Control Flow | `if (x == 10) then { 10 * 10; } else { 100; } |
 
 ### Data Types
 

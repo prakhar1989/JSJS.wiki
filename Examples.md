@@ -3,8 +3,8 @@
 def ninetyNineBottles (): unit = {
    val toStr(x:num) : string = {
       if (num == 0)
-      then { "No More"; }
-      else { num.toString(); }
+      then { "no More"; }
+      else { String.toString(num); }
    }
 
    val ninetyNine (x:num) : unit = {
@@ -14,9 +14,16 @@ def ninetyNineBottles (): unit = {
          println( "Go to the store and buy some more, 99 bottles of beer on the wall." );   
       } 
       else {
-         println( num.toString() ^ "bottle of beer on the wall, " ^ num.toString() ^  bottle of beer." );
-         println( "Take one down and pass it around, " ^ (num - 1).toString() ^  bottle of beer on the wall." );
-         nintetyNine(x-1);
+         println( toStr(num) ^ "bottle of beer on the wall, " ^ toStr(num) ^  bottle of beer." );
+         if(x==2)
+         then {
+            println( "Take one down and pass it around, " ^ toStr(num - 1) ^  bottle of beer on the wall." );
+            nintetyNine(x-1);
+         }
+         else{
+            println( "Take one down and pass it around, " ^ toStr(num - 1) ^  bottles of beer on the wall." );
+            nintetyNine(x-1);
+         }
       }
    }
 

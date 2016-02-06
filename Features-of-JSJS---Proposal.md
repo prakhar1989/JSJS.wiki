@@ -22,5 +22,5 @@ JSJS will provide immutable implementations for Lists and Maps in the language, 
 Support for polymorphic types is another fundamental feature of functional programming. This allows functions to take arguments of generic types and perform some operation on them, without the function being required to explicitly know the underlying types of the argument. For eg., we can have a function that takes as an argument a list of any type, and performs some operation on it. This function can work with both lists of numbers and lists of strings. JSJS supports polymorphism for the built-in data types.
 
 * **Functions as First-Class Objects**<br/>
-Functions in JSJS will be first-class objects. Functions can be passed as arguments to other functions, returned by other functions, and can be assigned to variables. JSJS will also support anonymous functions.
-JavaScript has support for functions as first-class objects, so we will be providing some syntactic sugar to make their usage nicer.
+Functions in JSJS are first-class objects. Functions can be passed as arguments to other functions, returned by other functions, and can be assigned to variables. JSJS also supports anonymous functions.
+JavaScript has support for functions as first-class objects, so JSJS provides some syntactic sugar to make their usage sweeter.

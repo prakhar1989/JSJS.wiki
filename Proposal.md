@@ -46,7 +46,7 @@ In conclusion, we believe that JSJS's list of features and Javascript's ubiquity
 | Unit | `a : unit` | |
 | List | `a : list T` | where T is type of elements of the list |
 | Map | `a : <T : U>` | where T is type of the key and U is type of the value |
-| Function | `a : (T, T, ..) -> U` | where T is type of the arguments taken by the function <br> and U is the return type of the function |
+| Function | `a : (T, T, ..) -> U` | where T is type of the arguments taken by the function and U is the return type of the function |
 
 ### Primitive Data Types
 

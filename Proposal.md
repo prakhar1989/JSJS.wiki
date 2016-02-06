@@ -118,12 +118,16 @@ val foo = Map.set(passwords, "foo", 12345);
 
 ##### Function Expressions
 ```scala 
+// defines a function square that takes
+// a `num` argument and returns a `num`
 def square (x: num) : num = x * x;
 ```
 
 ##### Multi-line functions
 ```scala
-// function multi-line
+// multi-line statements (i.e blocks) are separated by 
+// a semicolon. The last line in a block is returned automatically.
+// Hence, there is no explicit `return` keyword
 def cube (x: num): num = {
   val sq = square(x);
   x * sq;
@@ -132,17 +136,23 @@ def cube (x: num): num = {
 
 ##### Functions as values
 ```scala
-// equivalent to def sq (x: num) : num = x * x;
+// Assigns the name `sq` to an anonymous function.
+// Functionally equivalent to def sq (x: num) : num = x * x;
 val sq : (num) -> num = (x: num) : num => x * x;
 ```
 
 ##### Anonymous Functions
 ```scala
+// passing an anonymous function using the arrow syntax
 val squares : list num = map((x: num) : num => x * x, [1, 2, 3, 4]);
 ```
 
 ##### Polymorphic Functions
 ```scala
+// defining a polymorphic function that takes two arguments
+// The first argument is a function, the second is a list. 
+// Finally, the return type of this function is another list
+// of (possibly) a different type than the input list.
 def map (f: (T) -> U, l: list T): list U {
    if (List.empty?(l)) 
    then { []; }

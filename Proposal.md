@@ -35,6 +35,19 @@ In conclusion, we believe that JSJS's list of features and Javascript's ubiquity
 | Comments | Single line comments - `// this is a comment` |
 | Control Flow | `if (x == 10) then { 10 * 10; } else { 100; }` |
 
+### Type Declaration
+
+| Values | Type Declaration | Description | 
+| ------ | ---------------- | ----------- |
+| Any | `a : T` <br> `a : U` | where T and U can be any of the types given below
+| Number | `a : num` | |
+| Logic Values | `a : bool` | | 
+| String | `a : string` | |
+| Unit | `a : unit` | |
+| List | `a : list T` | where T is type of elements of the list |
+| Map | `a : <T : U>` | where T is type of the key and U is type of the value |
+| Function | `a : (T, T, ..) -> U` | where T is type of the arguments taken by the function <br> and U is the return type of the function |
+
 ### Primitive Data Types
 
 Data Types| Example | Declaration |
@@ -65,7 +78,7 @@ unit | `unit` | ```val dontcare : unit = println("Hello World!!!")``` |
 
 ##### List Type Declaration
 - The **list** keyword is used to declare the type of a list
-- Type declaration for a list: `a : list -element type-`
+- Type declaration for a list: `a : list T`
 
 ##### List Declaration
 ```scala
@@ -94,7 +107,7 @@ val length : num = List.length([1, 2, 3, 4, 5, 6])
 
 ##### Map Type Declaration
 - The **<>** construct is used to declare a map
-- Map Type Declaration: `a : <-key type-, -value type->`
+- Map Type Declaration: `a : <T, U>` where T is type of the key and U is the type of the value.
 
 #####Map Declaration
 ```scala
@@ -125,6 +138,11 @@ val foo = Map.set(passwords, "foo", 12345);
 
 #### Functions
 
+##### Function Type Declaration
+- jsjs has a unique way of declaring the type or signature of a function.
+- This is particularly needed when declaring anonymous functions.
+- Function type is declared as: `f : (T, T, ...) -> U` where T are types of the arguments and U is the return type of the function
+
 ##### Function Expressions
 ```scala 
 // defines a function square that takes
@@ -142,10 +160,6 @@ def cube (x: num): num = {
   x * sq;
 }
 ```
-##### Function Type Declaration
-- jsjs has a unique way of declaring the type or signature of a function.
-- This is particularly needed when declaring anonymous functions.
-- Function type is declared as: `f : (-arg1 type-, -arg1 type-, ...) -> -return type-`
 
 ##### Functions as values
 ```scala

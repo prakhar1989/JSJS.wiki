@@ -65,8 +65,6 @@ def mergeSort (a : list num) : list num = {
    val size = List.size(a);
    if (size == 0 || size == 1) 
    then { a; }
-   else { 
-      merge(split(a, 0, n/2), split(a, n/2+1, size-1));
-   }
+   else { merge(split(a, 0, n/2), split(a, n/2+1, size-1)); }
 }
 ```

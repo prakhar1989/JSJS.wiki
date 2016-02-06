@@ -10,10 +10,10 @@
 
 Data Types| Example | Declaration |
 ----------| --------| ----------- |
-num | 42, -42, 4.2, -0.00042 | ``` val a : num = 42; ```
-bool | true, false| ``` val isAwesome? : bool = true;```
-string | "jsjs", "is", "the", "best", "!!!" | ``` val name : string = "jsjs";```
-unit | () | :x: |
+num | `42, -42, 4.2, -0.00042` | ``` val a : num = 42; ```
+bool | `true, false` | ``` val isAwesome? : bool = true;```
+string | `"jsjs", "is", "the", "best", "!!!\n"` | ``` val name : string = "jsjs";```
+unit | `unit` | :x: |
 
 ### Operators 
 

@@ -35,14 +35,14 @@ In conclusion, we believe that JSJS's list of features and Javascript's ubiquity
 | Comments | Single line comments - `// this is a comment` |
 | Control Flow | `if (x == 10) then { 10 * 10; } else { 100; }` |
 
-### Data Types
+### Primitive Data Types
 
 Data Types| Example | Declaration |
 ----------| --------| ----------- |
-num | 42, -42, 4.2, -0.00042 | ``` val a : num = 42; ```
-bool | true, false| ``` val isAwesome? : bool = true;```
-string | "jsjs", "is", "the", "best", "!!!" | ``` val name : string = "jsjs";```
-unit | () | :x: |
+num | `42, -42, 4.2, -0.00042` | ``` val a : num = 42; ```
+bool | `true, false` | ``` val isAwesome? : bool = true;```
+string | `"jsjs", "is", "the", "best", "!!!\n"` | ``` val name : string = "jsjs";```
+unit | `unit` | ```val dontcare : unit = println("Hello World!!!")``` |
 
 ### Operators 
 
@@ -59,9 +59,14 @@ unit | () | :x: |
 | Logical NOT | `!a` | bool |
 | Concat | `a ^ b` | string | 
 
-### Data Structures
+### Non-Primitive Data Types
 
 #### List 
+
+##### List Type Declaration
+- The **list** keyword is used to declare the type of a list
+- Type declaration for a list: `a : list -element type-`
+
 ##### List Declaration
 ```scala
 // List of strings
@@ -87,6 +92,10 @@ val length : num = List.length([1, 2, 3, 4, 5, 6])
 ```
 #### Map
 
+##### Map Type Declaration
+- The **<>** construct is used to declare a map
+- Map Type Declaration: `a : <-key type-, -value type->`
+
 #####Map Declaration
 ```scala
 // creates a map with key of string type and value of num type.
@@ -96,7 +105,7 @@ val passwords : <string: num> = {
  "baz" : 5533
 };
 
-// creates a map of key string type and value being another map 
+// creates a map with key of string type and value being another map 
 // that has key of string type and value of num type.
 val students : <string: <string: num>> = {
   "foo": { "marks": 97 },
@@ -133,6 +142,10 @@ def cube (x: num): num = {
   x * sq;
 }
 ```
+##### Function Type Declaration
+- jsjs has a unique way of declaring the type or signature of a function.
+- This is particularly needed when declaring anonymous functions.
+- Function type is declared as: `f : (-arg1 type-, -arg1 type-, ...) -> -return type-`
 
 ##### Functions as values
 ```scala

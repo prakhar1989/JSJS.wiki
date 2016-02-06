@@ -6,7 +6,7 @@
 |---------|-----------|
 
 
-### Data Types
+### Primitive Data Types
 
 Data Types| Example | Declaration |
 ----------| --------| ----------- |
@@ -30,9 +30,14 @@ unit | `unit` | ```val dontcare : unit = println("Hello World!!!") |
 | Logical NOT | `!a` | bool |
 | Concat | `a ^ b` | string | 
 
-### Data Structures
+### Non-Primitive Data Types
 
 #### List 
+
+##### List Type Declaration
+- The **list** keyword is used to declare a list
+- The type of a variable containing a list is written as: `list : <type of the element of the list>`
+
 ##### List Declaration
 ```scala
 // List of strings
@@ -57,6 +62,11 @@ val tail : list num = List.tl([1, 2, 3, 4, 5, 6])
 val length : num = List.length([1, 2, 3, 4, 5, 6])
 ```
 #### Map
+
+##### Map Type Declaration
+- The **<>** construct is used to declare a map
+- The type of a variable containing a list is written as: `*variable name* : list *type of the element of the list*`
+
 
 #####Map Declaration
 ```scala

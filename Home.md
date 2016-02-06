@@ -6,6 +6,7 @@ Welcome to the PLT wiki!
 - [Proposal](proposal)
 - [Proposal - Bahul](proposal-bahul)
 - [Proposal - Gaurang](proposal-gaurang)
+- [Example programs](Examples)
 
 ### Inspiration
 - [Interesting Projects](projects)

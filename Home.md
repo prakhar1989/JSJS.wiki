@@ -14,7 +14,7 @@ Welcome to the PLT wiki!
 - [Meeting 2](meeting 2)
 
 ### Meeting Notes with TA
-- [Meeting 1](meet1)
+- [Meeting 1](Meeting-1-with-TA)
 
 ### General Tips
 - [Lexical Analysis](lexical analysis)

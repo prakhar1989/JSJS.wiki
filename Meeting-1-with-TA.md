@@ -1,26 +1,32 @@
 ### Progress
 
-- [ ] Expressions
+- [ ] **Expressions**
   - [x] Arithmetic operators
   - [x] Boolean operators
   - [x] Relational operators
+  - [x] Unary operators
   - [x] Assignments 
   
-- [ ] Functions
-- [ ] If-then-else
+- [ ] **Functions**
+  - [x] Scanner
+  - [ ] Parser
 
-- [ ] Type checking
+- [ ] **If-then-else**
+  - [x] Scanner
+  - [ ] Parser
+
+- [ ] **Type checking**
   - [x] Type checking for expressions
 
-- [ ] Error Reporting
+- [ ] **Error Reporting**
   - [x] Scanner Errors
   - [x] Parser Errors
   - [x] Line number, char number reporting for scanner and parser
   - [x] Type checking errors
   - [ ] Detailed type mismatch errors (expected `num` got `bool`)
 
-- [ ] Test Suite
+- [ ] **Test Suite**
   - [x] Workflow setup
   - [ ] Testcases for scanner and parser
 
-- [ ] Codegen
+- [ ] **Codegen**

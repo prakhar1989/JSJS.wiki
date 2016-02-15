@@ -1,3 +1,6 @@
+### Date
+15 Feb 2016
+
 ### Progress
 
 - [ ] **Expressions**
@@ -30,3 +33,8 @@
   - [ ] Testcases for scanner and parser
 
 - [ ] **Codegen**
+
+### Milestone: Hello World
+- [ ] Functions
+- [ ] Codegen to JS 
+- [ ] Printing

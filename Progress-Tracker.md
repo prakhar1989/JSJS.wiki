@@ -1,5 +1,3 @@
-### Progress
-
 - [ ] **Expressions**
   - [x] Arithmetic operators
   - [x] Boolean operators

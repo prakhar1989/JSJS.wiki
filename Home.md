@@ -7,23 +7,17 @@ Welcome to the JSJS wiki!
 ----
 
 See the current progress of the project
-###[Progress Tracker](Progress-Tracker)
+##### [Progress Tracker](Progress-Tracker)
 
 ----
 
-### Language Details
+#### Miscellany 
+
+##### Language Details
 - [Syntax](syntax)
 - [Proposal](proposal)
 - [Features](features)
 - [Example programs](Examples)
 
-### Inspiration
+##### Inspiration
 - [Interesting Projects](projects)
-
-### Meeting Notes
-- [Meeting 1](meeting 1)
-- [Meeting 2](meeting 2)
-
-### General Tips
-- [Lexical Analysis](lexical analysis)
-

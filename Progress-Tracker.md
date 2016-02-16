@@ -1,6 +1,3 @@
-### Date
-15 Feb 2016
-
 ### Progress
 
 - [ ] **Expressions**
@@ -26,7 +23,8 @@
   - [x] Parser Errors
   - [x] Line number, char number reporting for scanner and parser
   - [x] Type checking errors
-  - [ ] Detailed type mismatch errors (expected `num` got `bool`)
+  - [x] Detailed type mismatch errors (expected `num` got `bool`)
+  - [x] Errors for mutating values
 
 - [ ] **Test Suite**
   - [x] Workflow setup

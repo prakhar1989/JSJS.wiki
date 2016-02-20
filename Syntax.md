@@ -38,17 +38,15 @@ val rest : list string = List.tl(friends);
 
 ### Map
 ```scala
-val passwords : <string: num> = {
+val passwords : <string: num> = <
  "foo" : 1245,
  "bar" : 5567,
- "baz" : 5533
-};
+ "baz" : 5533>;
 
-val students : <string: <string: num>> = {
-  "foo": { "marks": 97 },
-  "bar": { "marks": 23 },
-  "baz": { "marks": 47 },
-};
+val students : <string: <string: num>> = <
+  "foo": <"marks": 97>,
+  "bar": <"marks": 23>,
+  "baz": <"marks": 47>>;
 
 val foo = Map.get(passwords, "foo");
 val foo = Map.set(passwords, "foo", 12345);

@@ -4,6 +4,7 @@
    * Generic Types
    * Function Types
 
+
 * Lexical Conventions
    * Identifiers
    * Keywords
@@ -20,11 +21,14 @@
       * String
       * Operator Precedence
    * Comments
+   * Blocks
+
 
 * Expressions
    * Syntax Notation
    * Type Expressions
    * if-then-else
+
 
 * Functions
    * Declarations
@@ -32,7 +36,9 @@
    * Function types
    * Polymorphic functions
 
+
 * Modules
    * Usages
+
 
 * [Comparison with Javascript](http://elm-lang.org/docs/from-javascript)

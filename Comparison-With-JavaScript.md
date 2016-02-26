@@ -1,28 +1,28 @@
 ## Literals
 | JS | JSJS |
 |----|------|
-| 3 | 3 |
-| 3.1415 | 3.1415 |
-| "Hello World!" | "Hello World!" |
-| 'Hello world!' | Cannot use single quotes for strings |
-| true | true |
-| [1,2,3] | [1,2,3]|
-| { "foo" : "1", "bar" : "2" } | { "foo" : "1", "bar" : "2" } |
+| `3` | `3` |
+| `3.1415` | `3.1415` |
+| `"Hello World!"` | `"Hello World!"` |
+| `'Hello world!'` | Cannot use single quotes for strings |
+| `true` | `true` |
+| `[1,2,3]` | `[1,2,3]`|
+| `{ "foo" : "1", "bar" : "2" }` | `{ "foo" : "1", "bar" : "2" }` |
 
 ## Assignments
 | JS | JSJS |
 |----|------|
-| var x = 10 | val x : num = 10 |
-| var x = 'foo'; | val x : string = "foo"; |
-| var x = true; | val x : bool = true; |
-| var x = [1,2,3]; | val x : list num = "foo"; |
-| var x = { "foo" : "1", "bar", "2" }; | var x <string : string> = { "foo" : "1", "bar", "2" }; |
-| var x = function(x, y) { return x+y; } | val sq : (num) -> num = /\\(x) => x+y; |
+| `var x = 10` | `val x : num = 10` |
+| `var x = 'foo'`; | `val x : string = "foo";` |
+| `var x = true;` | `val x : bool = true;` |
+| `var x = [1,2,3];` | `val x : list num = [1,2,3];` |
+| `var x = { "foo" : "1", "bar", "2" };` | `val x <string : string> = { "foo" : "1", "bar", "2" };` |
+| `var x = function(x, y) { return x+y; }` | `val sq : (num) -> num = /\\(x) => x+y;` |
 
 ## Functions
 | JS | JSJS |
 |----|------|
-| function add(x,y) { return x + y; } | TBD |
+| `function add(x,y) { return x + y; }` | TBD |
 | function(x,y) { return x + y; } | /\\(x,y) => x+y; |
 | List.map(function(x) { return x*x; }, [1, 2, 3, 4]); | List.map(( /\\(x) => x * x ), [1, 2, 3, 4]); | 
 | Math.max(3, 4) | Math.max(3, 4) |

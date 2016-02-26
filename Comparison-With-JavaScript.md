@@ -36,5 +36,6 @@
 
 ## Strings
 | JS | JSJS |
+|----|------|
 | 'abc' + '123' | "abc" ^ "123" |
 | 'abc'.length | String.length("abc") |

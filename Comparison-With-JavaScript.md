@@ -35,5 +35,6 @@
 | return 42; | No return statements, since everything is expression | 
 
 ## Strings
+| JS | JSJS |
 | 'abc' + '123' | "abc" ^ "123" |
 | 'abc'.length | String.length("abc") |

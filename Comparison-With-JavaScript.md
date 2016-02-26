@@ -23,19 +23,19 @@
 | JS | JSJS |
 |----|------|
 | `function add(x,y) { return x + y; }` | TBD |
-| function(x,y) { return x + y; } | /\\(x,y) => x+y; |
-| List.map(function(x) { return x*x; }, [1, 2, 3, 4]); | List.map(( /\\(x) => x * x ), [1, 2, 3, 4]); | 
-| Math.max(3, 4) | Math.max(3, 4) |
+| `function(x,y) { return x + y; } | `/\\(x,y) => x+y;` |
+| `List.map(function(x) { return x*x; }, [1, 2, 3, 4]);` | `List.map(( /\\(x) => x * x ), [1, 2, 3, 4]);` | 
+| `Math.max(3, 4)` | `Math.max(3, 4)` |
 
 ## Control Flow
 | JS | JSJS |
 |----|------|
-| if(x > y) { return x; } | NA, else construct necessary |
-| if(x > y) { return x; } else { return y; } | if(x > y) then { x; } else { y; } |
-| return 42; | No return statements, since everything is expression | 
+| `if(x > y) { return x; }` | NA, else construct necessary |
+| `if(x > y) { return x; } else { return y; }` | `if(x > y) then { x; } else { y; }` |
+| `return 42;` | No return statements, since everything is expression | 
 
 ## Strings
 | JS | JSJS |
 |----|------|
-| 'abc' + '123' | "abc" ^ "123" |
-| 'abc'.length | String.length("abc") |
+| `'abc' + '123'` | `"abc" ^ "123"` |
+| `'abc'.length` | `String.length("abc")` |

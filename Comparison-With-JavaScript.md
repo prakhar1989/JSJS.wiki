@@ -17,7 +17,7 @@
 | var x = true; | val x : bool = true; |
 | var x = [1,2,3]; | val x : list num = "foo"; |
 | var x = { "foo" : "1", "bar", "2" }; | var x <string : string> = { "foo" : "1", "bar", "2" }; |
-| var x = function(x, y) { return x+y; } | val sq : (num) -> num = /\(x) => x+y; |
+| var x = function(x, y) { return x+y; } | val sq : (num) -> num = /\\(x) => x+y; |
 
 ## Functions
 | JS | JSJS |

@@ -13,4 +13,4 @@
 |----|------|
 | function(x,y) { return x + y; } | def a (x : num , y : num) : num { return x + y; } |
 | function(x,y) { return x + y; } | /\\(x,y) => x+y; |
-| List.map(function(x) { return x*x; }, [1, 2, 3, 4]); | List.map((/\\(x) => x * x), [1, 2, 3, 4]); | 
+| List.map(function(x) { return x*x; }, [1, 2, 3, 4]); | List.map(( /\\(x) => x * x ), [1, 2, 3, 4]); | 

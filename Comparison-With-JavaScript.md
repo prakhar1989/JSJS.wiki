@@ -17,11 +17,12 @@
 | var x = true; | val x : bool = true; |
 | var x = [1,2,3]; | val x : list num = "foo"; |
 | var x = { "foo" : "1", "bar", "2" }; | var x <string : string> = { "foo" : "1", "bar", "2" }; |
+| var x = function(x, y) { return x+y; } | val sq : (num) -> num = /\(x) => x+y; |
 
 ## Functions
 | JS | JSJS |
 |----|------|
-| function(x,y) { return x + y; } | def a (x : num , y : num) : num { return x + y; } (Needs to be changed) |
+| function(x,y) { return x + y; } | def a (x : num , y : num) : num { x + y; } (Needs to be changed) |
 | function(x,y) { return x + y; } | /\\(x,y) => x+y; |
 | List.map(function(x) { return x*x; }, [1, 2, 3, 4]); | List.map(( /\\(x) => x * x ), [1, 2, 3, 4]); | 
 | Math.max(3, 4) | Math.max(3, 4) |
@@ -29,8 +30,8 @@
 ## Control Flow
 | JS | JSJS |
 |----|------|
-| if(x > y) { return x; } | NA |
-| if(x > y) { return x; } else { return y; } | if(x > y) then { return x; } else { return y; } |
+| if(x > y) { return x; } | NA, else construct necessary |
+| if(x > y) { return x; } else { return y; } | if(x > y) then { x; } else { y; } |
 | return 42; | No return statements, since everything is expression | 
 
 ## Strings

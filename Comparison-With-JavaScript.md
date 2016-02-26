@@ -22,7 +22,7 @@
 ## Functions
 | JS | JSJS |
 |----|------|
-| function(x,y) { return x + y; } | TBD |
+| function add(x,y) { return x + y; } | TBD |
 | function(x,y) { return x + y; } | /\\(x,y) => x+y; |
 | List.map(function(x) { return x*x; }, [1, 2, 3, 4]); | List.map(( /\\(x) => x * x ), [1, 2, 3, 4]); | 
 | Math.max(3, 4) | Math.max(3, 4) |
@@ -37,4 +37,3 @@
 ## Strings
 | 'abc' + '123' | "abc" ^ "123" |
 | 'abc'.length | String.length("abc") |
-| 'abc'.toUpperCase() | String.toUpper("abc") |

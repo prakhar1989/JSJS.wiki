@@ -9,10 +9,19 @@
 | [1,2,3] | [1,2,3]|
 | { "foo" : "1", "bar" : "2" } | { "foo" : "1", "bar" : "2" } |
 
+## Assignments
+| JS | JSJS |
+|----|------|
+| var x = 10 | val x : num = 10 |
+| var x = 'foo'; | val x : string = "foo"; |
+| var x = true; | val x : bool = true; |
+| var x = [1,2,3]; | val x : list num = "foo"; |
+| var x = { "foo" : "1", "bar", "2" }; | var x <string : string> = { "foo" : "1", "bar", "2" }; |
+
 ## Functions
 | JS | JSJS |
 |----|------|
-| function(x,y) { return x + y; } | def a (x : num , y : num) : num { return x + y; } |
+| function(x,y) { return x + y; } | def a (x : num , y : num) : num { return x + y; } (Needs to be changed) |
 | function(x,y) { return x + y; } | /\\(x,y) => x+y; |
 | List.map(function(x) { return x*x; }, [1, 2, 3, 4]); | List.map(( /\\(x) => x * x ), [1, 2, 3, 4]); | 
 | Math.max(3, 4) | Math.max(3, 4) |
@@ -22,3 +31,9 @@
 |----|------|
 | if(x > y) { return x; } | NA |
 | if(x > y) { return x; } else { return y; } | if(x > y) then { return x; } else { return y; } |
+| return 42; | No return statements, since everything is expression | 
+
+## Strings
+| 'abc' + '123' | "abc" ^ "123" |
+| 'abc'.length | String.length("abc") |
+| 'abc'.toUpperCase() | String.toUpper("abc") |

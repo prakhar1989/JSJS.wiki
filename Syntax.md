@@ -62,7 +62,9 @@ val iseven? = if (x % 2 == 0) then {true;} else {false;}
 ### Function
 ```scala
 // simple expression
-def square (x: num) : num = x * x;
+def square (x: num) : num { 
+   x * x;
+}
 
 // function multi-line
 def cube (x: num): num {

@@ -38,17 +38,17 @@ val rest : list string = List.tl(friends);
 
 ### Map
 ```scala
-val passwords : <string: num> = <[
+val passwords : <string: num> = {
  "foo" : 1245,
  "bar" : 5567,
  "baz" : 5533
-]>;
+};
 
-val students : <string: <string: num>> = <[
-  "foo": <["marks": 97]>,
-  "bar": <["marks": 23]>,
-  "baz": <["marks": 47]>
-]>;
+val students : <string: <string: num>> = {
+  "foo": { "marks": 97 },
+  "bar": { "marks": 23 },
+  "baz": { "marks": 47 }
+};
 
 val foo = Map.get(passwords, "foo");
 val foo = Map.set(passwords, "foo", 12345);
@@ -65,7 +65,7 @@ val iseven? = if (x % 2 == 0) then {true;} else {false;}
 def square (x: num) : num = x * x;
 
 // function multi-line
-def cube (x: num): num = {
+def cube (x: num): num {
   val sq = square(x);
   x * sq;
 }
@@ -87,7 +87,7 @@ def map (f: (T) -> U, l: list T): list U {
 val squares : list num = map((x: num) : num => x * x, [1, 2, 3, 4]);
 
 // finding factorial
-def fact (n: num) : num = {
+def fact (n: num) : num {
   if (n == 0) then { 
      1;
   } else {
@@ -96,7 +96,7 @@ def fact (n: num) : num = {
 }
 
 // summing a list 
-def sumlist (xs: list num) : num = {
+def sumlist (xs: list num) : num {
   val aux = (total: num, l: list num) => {
      if (List.empty?(l)) 
      then { total; }
@@ -106,7 +106,7 @@ def sumlist (xs: list num) : num = {
 }
 
 // printing a list
-def printlist (xs: list string) : unit = {
+def printlist (xs: list string) : unit {
   List.iter((x: string) : unit => { println(x); } , xs);
 }
 ```

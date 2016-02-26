@@ -8,9 +8,16 @@ JSJS is a strongly typed language for the web. Taking inspiration from languages
 - Familiar to functional programmers
 - Explicit is better than implicit
 
-Types
+### Types
 
-Primitive Types and Values
+Types are at the forefront of JSJS. Every value declaration, functions, and even compound literals need an explicit type definition. This section elaborates more on the different types of data that JSJS supports.
+
+#### Primitive Types
+There are four fundamental types or *primitive* types in JSJS.
+
+##### `num`
+The `num` or the `number` type in JSJS
+
 Composite Types
 Generic Types
 Function Types

@@ -18,6 +18,7 @@ See the current progress of the project
 - [Proposal](proposal)
 - [Features](features)
 - [Example programs](Examples)
+- [Reference Manual](https://github.com/prakhar1989/JSJS/wiki/Language-Reference-Manual)
 
 ##### Inspiration
 - [Interesting Projects](projects)

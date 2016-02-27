@@ -20,11 +20,29 @@ The `num` or the `number` type in JSJS corresponds to the [Number](https://devel
 
 According to the ECMAScript standard, there is only one number type: the double-precision 64-bit binary format IEEE 754 value (number between -(253 -1) and 253 -1). There is no specific type for integers and hence the same type is used to represent floating-point numbers.
 
+**AST**:
+```ocaml
+type primitiveType = 
+  | TNum 
+```
+
 ##### String
 The `string` type in JSJS is used to represent textual data and corresponds to the [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) type in Javascript. It is a set of "elements" of 16-bit unsigned integer values. Each element in the String occupies a position in the String. The first element is at index 0, the next at index 1, and so on. The length of a String is the number of elements in it. 
 
+**AST**:
+```ocaml
+type primitiveType = 
+  | TString 
+```
+
 ##### Boolean
 The `bool` type in JSJS represents a logical entity and can have two values: `true`, and `false`.
+
+**AST**:
+```ocaml
+type primitiveType = 
+  | TBool 
+```
 
 ##### Unit
 Unit, written `unit`, is a built-in type that has only one value. It is mostly used for functions that causes side effects and have no useful return value.
@@ -34,6 +52,12 @@ Unit is also used for interopability with functions in Go that has no return val
 val nothing = /\(x: string): unit => print(x)
 ```
 The literal `unit` has the type `unit`.
+
+**AST**:
+```ocaml
+type primitiveType = 
+  | TBool 
+```
 
 #### Composite Types
 There are two primary composite types in JSJS
@@ -46,6 +70,12 @@ Like other functional programming languages, Lists are the fundamental data stru
 
 Lists in JSJS are homogenous, i.e they can contain only one type of data. A list whose type is declared as `list num` can only store elements of `num` type. Lists can also contain other lists which have a type `list list T`.
 
+**AST**:
+```ocaml
+type primitiveType = 
+  | TList of primitiveType
+```
+
 ##### Maps
 Maps is another important data structure in JSJS and is treated as a first-class citizen. Since JSJS compiles down to Javascript where Maps (called objects) are used extremely liberally, Javascript programmers will feel right at home in accessing this useful data structure with as much ease as they are used to. Map types follow a different syntax for declaration: `<T: U>` where `T`is the type of the key and `U` is the type of the value stored in the Map. Example declarations of Maps are - 
 ```scala
@@ -57,6 +87,12 @@ val friends : <string: list num> = { ... }
 val people : <string: <string: bool>> = { ... }
 ```
 Like lists, Maps in JSJS are homogenous. Like other strongly typed languages, the keys of a map should have the same type and so should the values.
+
+**AST**:
+```ocaml
+type primitiveType = 
+  | TMap of primitiveType * primitiveType
+```
 
 #### Function Types
 Like other values, functions are expressions in JSJS. That means that functions also have types and functions expression also have a function type. The type of a function, is mapping of types from its formal arguments to its return type. Thus a function that takes `n` arguments has the following type signature - `(T1, T2, T3, ... Tn) -> T`.

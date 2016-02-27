@@ -3,4 +3,10 @@ JSJS supports various operators for different data types. Broadly, JSJS includes
 
 ### Arithmetic Operators
 JSJS supports the following arithmetic operators: `+, -, *, /, %.`.  
-1. `+` - addition operator 
+  
+1. `+` - Addition  
+It can be used with literalsa as well with other variables.
+```
+val x : num = 5 + 3;
+val y : num = x + y;
+```

@@ -103,7 +103,10 @@ A string literal is represented as a sequence of zero or more ASCII characters e
 - "\r" - carriage return
 - "\t" - tab character
 
-`string = ([' '-'!' '#'-'[' ']'-'~'] | '\\' ['\\' '"' 'n' 'r' 't'])*`
+*Regular Expression*:
+```ocaml
+string = ([' '-'!' '#'-'[' ']'-'~'] | '\\' ['\\' '"' 'n' 'r' 't'])*
+```
 
 ### List Literals
 
@@ -135,7 +138,7 @@ A map literal is represented by comma separated key-value pairs that are enclose
 
 *Grammar*:
 ```ocaml
- | LBRACE kv_pairs RBRACE                   { MapLit($2) }
+ | LBRACE kv_pairs RBRACE                      { MapLit($2) }
 
 kv_pairs:
     | kv = separated_list(COMMA, kv_pair)      { kv }

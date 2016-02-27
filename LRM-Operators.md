@@ -125,10 +125,20 @@ JSJS defines a precedence order in which operations are performed when more than
 Following is the chart of operator precedence.
 
 ```scala
-=
-^, &&, ||
-!
-<=, >=, <, >, ==, !=
-+, -
 *, /, %
++, -
+<=, >=, <, >, ==, !=
+!
+^, &&, ||
+=
+```
+The following OCAML code defines the operator precedence of for our parser. The precedence increases from top to bottom which means that operators on the bottom are always executed first.
+```ocaml
+%right ASSIGN
+%left CARET AND OR
+%left NOT
+%left LTE GTE LT GT EQUALS NEQ
+%left PLUS MINUS
+%left MULTIPLY DIVIDE MODULUS
+%left NEG
 ```

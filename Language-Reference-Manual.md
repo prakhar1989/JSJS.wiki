@@ -1,19 +1,18 @@
 * ~~Types~~
-   * Primitive Types and Values
-   * Composite Types
-   * Generic Types
-   * Function Types
-
+   * ~~Primitive Types and Values~~
+   * ~~Composite Types~~
+   * ~~Generic Types~~
+   * ~~Function Types~~
 
 * Lexical Conventions
-   * Identifiers
-   * Keywords
-   * Literals
-      * Number
-      * Bool
-      * String
-      * Maps
-      * Lists
+   * ~~Identifiers~~
+   * ~~Keywords~~
+   * ~~Literals~~
+      * ~~Number~~
+      * ~~Bool~~
+      * ~~String~~
+      * ~~Maps~~
+      * ~~Lists~~
    * Operators
       * Arithmetic
       * Relational
@@ -22,7 +21,6 @@
       * Operator Precedence
    * Comments
    * Blocks
-
 
 * Expressions
    * Syntax Notation
@@ -41,4 +39,4 @@
    * Usages
 
 
-* [Comparison with Javascript](http://elm-lang.org/docs/from-javascript)
+* ~~[Comparison with Javascript](http://elm-lang.org/docs/from-javascript)~~

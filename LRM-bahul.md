@@ -47,9 +47,9 @@ person1
 // Invalid Identifiers for values and functions
 X
 1person
-is?Empty
+isEmpt?y
 &name
-Name
+Person
 ```
 
 ###Module Identifiers

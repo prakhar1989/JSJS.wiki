@@ -35,8 +35,14 @@ val nothing = /\(x: string): unit => print(x)
 ```
 The literal `unit` has the type `unit`.
 
-
 #### Composite Types
+There are two primary composite types in JSJS
+
+##### Lists
+Like other functional programming languages, Lists are the fundamental data structures in JSJS. They serve as the primary basis of storing more than one related values together. The type signature of a list is `list T` where `T` is one of the other types - either primitive or composite. Here are a few examples of defining list types -
+- `list num`
+- `list string`
+- `list list bool`
 
 #### Generic Types
 

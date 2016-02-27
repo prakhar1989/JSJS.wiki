@@ -1,12 +1,116 @@
 ## Operators
-JSJS supports various operators for different data types. Broadly, JSJS includes Arithmetic Operators, Relational Operators, Boolean operators Assignment Operator and String Operator.
+JSJS supports various operators for different data types. Broadly, JSJS includes Arithmetic Operators, Relational Operators, Boolean operators, Assignment Operator and String Operator. While most of these are binary operators, some are unary operators as well. 
+```ocaml
+  | Binop of expr * op * expr
+  | Unop of op * expr
+```
+The above code excerpt defines two types of expressions. The former defines a binary operator while the latter gives the format of a unary operator. 
 
 ### Arithmetic Operators
-JSJS supports the following arithmetic operators: `+, -, *, /, %.`.  
-  
-1. `+` - Addition  
-It can be used with literalsa as well with other variables.
+JSJS supports the following arithmetic operators: `+, -, *, /, %.`. All arithmetic operators require two operands of `num` data types. These can be either literals or variables or a combination of the two.
+
+1. Addition  
+      ```scala
+      10 + 7; //17
+      x + y;
+      ```
+
+1. Substraction
+   ```scala
+   10 - 7; //3
+   x - y;
+   ```
+
+1. Multiplication
+   ```scala
+   10 * 7; //70
+   x * y;
+   ```
+
+1. Division
+   ```scala
+   21 / 7; //3
+   x / y;
+   ```
+
+1. Modulus
+   ```scala
+   10 % 7; //3
+   x % y;
+   ```
+
+### Relational Operators
+The following relational operators are supported by JSJS: `==, !=, >=, <=, >, <`. Relational operators require two operands. These operands can be of any primitive type namely, int, bool, string or unit. The only condition is that both the operands should be of the same type. These expressions always return a value of boolean data type.
+
+1. Equals
+   ```scala
+   5 == 5 //true
+   "abc" == "def" //false
+   true == false //false
+   ```
+
+1. Not Equals
+   ```scala
+   5 != 5 //false
+   "abc" != "def" //true
+   true != false //true
+   ```
+
+1. Less than
+   ```scala
+   5 < 5 // false
+   "abc" < "def" //true
+   true < false //false
+   ```
+
+1. Less than or Equals
+   ```scala
+   5 <= 5 //true
+   "abc" <= "def" //true
+   true <= false //false
+   ```
+
+1. Greater than
+   ```scala
+   5 > 5 //false
+   "abc" > "def" //false
+   true > false //true
+   ```
+
+1. Greater than or Equals
+   ```scala
+   5 >= 5 //true
+   "abc" >= "def" //false
+   true >= false //true
+   ```
+
+## Boolean operators
+JSJS supports three boolean operators: `&&, ||, !. `&&` and `||` act on two operands whereas `!` is a unary operator. These act on boolean data types and return a single value of type boolean.
+
+1. And
+   ```scala
+   true && false //false
+   x && y
+   ```
+
+1. Or
+   ```scala
+   true || false //true
+   x || y
+   ```
+
+1. And
+   ```scala
+   !true //false
+   !x
+   ```
+
+## Strings
+JSJS includes an operator for strings as well. The `^` operator is the string concatenation operator, which takes two strings and returns an output string formed by the concatenation of the two.
 ```scala
-val x : num = 5 + 3;
-val y : num = x + y;
+"abc" ^ "def" //"abcdef"
+x ^ y
 ```
+
+## Operator precedence
+All operators define a precedence order

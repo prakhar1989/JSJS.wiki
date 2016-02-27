@@ -3,6 +3,9 @@ Everything in JSJS is an expression. Accordingly, an entire JSJS program can be 
 ```ocaml
 program:
     | expr_list EOF                           { $1 }
+
+expr_list:
+    | exprs = nonempty_list(delimited_expr)   { exprs }
 ```
 
 All these expressions are composed of identifiers, operators, literals and function calls. Following is an exhaustive list of different types of expressions in JSJS:

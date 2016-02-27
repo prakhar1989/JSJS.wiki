@@ -105,7 +105,15 @@ JSJS supports three boolean operators: `&&, ||, !. `&&` and `||` act on two oper
    !x
    ```
 
-## Strings
+## Assignment Operator
+The assignment operator is used to assign a value to a constant. The value of the expression on the right side is executed and assigned to the constant on the left hand side of the assignment operator.
+```scala
+val x : num = 5 + 3;
+val y : string = "abc" ^ "def";
+val z : bool = true;
+```
+
+## String operator
 JSJS includes an operator for strings as well. The `^` operator is the string concatenation operator, which takes two strings and returns an output string formed by the concatenation of the two.
 ```scala
 "abc" ^ "def" //"abcdef"
@@ -113,4 +121,14 @@ x ^ y
 ```
 
 ## Operator precedence
-All operators define a precedence order
+JSJS defines a precedence order in which operations are performed when more than one operators are present in a single expression. The operators sharing the same precedence are executed according to their associativity. Operators which are left associative are executed from left to right. Similarly, right associative operators are executed from right to left. In JSJS, all operators are left associative except for the assign(=) operator. 
+Following is the chart of operator precedence.
+
+```scala
+=
+^, &&, ||
+!
+<=, >=, <, >, ==, !=
++, -
+*, /, %
+```

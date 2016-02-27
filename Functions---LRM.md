@@ -2,7 +2,7 @@
 All functions in JSJS are Lambda expressions. Since functions are treated as first class citizens, these lambda expressions can be assigned as values to identifiers, passed as arguments to other functions, and returned as values from other functions.  
 To make a named function declaration, a lambda expression is assigned to an identifier using the `val` keyword, just like any other type declaration.  
 
-### - Lambdas
+### * Lambdas
 Lambda expressions are denoted by the symbol `/\`, which resembles the upper case Greek letter Lambda.
 JSJS Lambda expressions have the following form:
 ```scala
@@ -61,7 +61,7 @@ literals:
     }
 ```
 
-### - Function Types
+### * Function Types
 When an identifier is assigned to a /\ expression, it becomes a value of the function type. The type of a function is 
 ```scala
 fn : (A,B) -> C

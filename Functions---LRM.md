@@ -94,7 +94,7 @@ primitive:
 | LPAREN args RPAREN THINARROW primitive  { TFun($2, $5) }
 
 args:
-    | args = separated_list(COMMA, primitive) { args }
+| args = separated_list(COMMA, primitive) { args }
 ```
 
 

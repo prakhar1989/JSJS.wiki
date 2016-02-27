@@ -48,7 +48,7 @@ Lists in JSJS are homogenous, i.e they can contain only one type of data. A list
 
 ##### Maps
 Maps is another important data structure in JSJS and is treated as a first-class citizen. Since JSJS compiles down to Javascript where Maps (called objects) are used extremely liberally, Javascript programmers will feel right at home in accessing this useful data structure with as much ease as they are used to. Map types follow a different syntax for declaration: `<T: U>` where `T`is the type of the key and `U` is the type of the value stored in the Map. Example declarations of Maps are - 
-```
+```scala
 // simple maps
 val names : <string: num> = { ... }
 val friends : <string: list num> = { ... }
@@ -59,7 +59,38 @@ val people : <string: <string: bool>> = { ... }
 Like lists, Maps in JSJS are homogenous. Like other strongly typed languages, the keys of a map should have the same type and so should the values.
 
 #### Function Types
+Like other values, functions are expressions in JSJS. That means that functions also have types and functions expression also have a function type. The type of a function, is mapping of types from its formal arguments to its return type. Thus a function that takes `n` arguments has the following type signature - `(T1, T2, T3, ... Tn) -> T`.
 
+```scala
+// type of a function that takes two arguments
+// of type num and returns a bool type.
+(num, num) -> bool
+```
+The type of a function is determined at the time of its declaration. Each formal argument in a function definition should have a type attached followed finally by the return type of the function. 
+
+```scala
+// a function declaration with explicit type annotations
+val pow : (num, num) -> num = /\(x: num, y: num): num = {
+   // ...
+}
+``` 
+
+Function types in the JSJS compiler are implemented using mutually recursive algebraic data-types.
+
+```ocaml
+type primitiveType = 
+  | T of char
+  | TSome
+  | TNum 
+  | TString 
+  | TBool 
+  | TUnit 
+  | TFun of funcType
+  | TList of primitiveType
+  | TMap of primitiveType * primitiveType
+and funcType = primitiveType list * primitiveType
+;;
+```
 
 #### Generic Types
 JSJS also supports polymorphic types. Polymorphic function types can contain of type variables. These are like placeholders for the types used when applying the polymorphic function. A type variable has to be defined by an uppercase single letter. 

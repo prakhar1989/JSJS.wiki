@@ -4,7 +4,7 @@
 
 Only single-line comments are allowed in JSJS. Anything followed by `//` on the line will be considered as a comment and will be ignored by the compiler.
 
-*Grammar*:
+*Lexer*:
 ```ocaml
 rule token =
     parse

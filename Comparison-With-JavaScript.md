@@ -9,6 +9,25 @@
 | `[1,2,3]` | `[1,2,3]`|
 | `{ "foo" : "1", "bar" : "2" }` | `{ "foo" : "1", "bar" : "2" }` |
 
+## Strings
+| JS | JSJS |
+|----|------|
+| `'abc' + '123'` | `"abc" ^ "123"` |
+| `'abc'.length` | `String.length("abc")` |
+
+## Data Structures
+| JS | JSJS |
+|----|------|
+|  | Map.set(map, "foo", "1"); |
+
+## Functions
+| JS | JSJS |
+|----|------|
+| `function add(x,y) { return x + y; }` | TBD |
+| `function(x,y) { return x + y; }` | `/\(x,y) => x+y;` |
+| `List.map(function(x) { return x*x; }, [1, 2, 3, 4]);` | `List.map(( /\(x) => x * x ), [1, 2, 3, 4]);` | 
+| `Math.max(3, 4)` | `Math.max(3, 4)` |
+
 ## Assignments
 | JS | JSJS |
 |----|------|
@@ -17,25 +36,11 @@
 | `var x = true;` | `val x : bool = true;` |
 | `var x = [1,2,3];` | `val x : list num = [1,2,3];` |
 | `var x = { "foo" : "1", "bar", "2" };` | `val x <string : string> = { "foo" : "1", "bar", "2" };` |
-| `var x = function(x, y) { return x+y; }` | `val sq : (num) -> num = /\\(x) => x+y;` |
-
-## Functions
-| JS | JSJS |
-|----|------|
-| `function add(x,y) { return x + y; }` | TBD |
-| `function(x,y) { return x + y; }` | `/\\(x,y) => x+y;` |
-| `List.map(function(x) { return x*x; }, [1, 2, 3, 4]);` | `List.map(( /\\(x) => x * x ), [1, 2, 3, 4]);` | 
-| `Math.max(3, 4)` | `Math.max(3, 4)` |
+| `var x = function(x, y) { return x+y; }` | `val sq : (num) -> num = /\(x) => x+y;` |
 
 ## Control Flow
 | JS | JSJS |
 |----|------|
 | `if(x > y) { return x; }` | NA, else construct necessary |
 | `if(x > y) { return x; } else { return y; }` | `if(x > y) then { x; } else { y; }` |
-| `return 42;` | No return statements, since everything is expression | 
-
-## Strings
-| JS | JSJS |
-|----|------|
-| `'abc' + '123'` | `"abc" ^ "123"` |
-| `'abc'.length` | `String.length("abc")` |
+| `return 42;` | No return statements, since everything is expression |

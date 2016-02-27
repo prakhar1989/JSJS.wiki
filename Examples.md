@@ -2,9 +2,9 @@
 ```scala
 def ninetyNineBottles (): unit = {
    def toStr(x:num) : string = {
-      if (num == 0)
+      if (x == 0)
       then { "no More"; }
-      else { String.toString(num); }
+      else { String.toString(x); }
    }
 
    def ninetyNine (x:num) : unit = {
@@ -14,14 +14,14 @@ def ninetyNineBottles (): unit = {
          println("Go to the store and buy some more, 99 bottles of beer on the wall.");   
       } 
       else {
-         println(toStr(num) ^ "bottle of beer on the wall, " ^ toStr(num) ^  " bottle of beer.");
+         println(toStr(x) ^ "bottle of beer on the wall, " ^ toStr(x) ^  " bottle of beer.");
          if(x==2)
          then {
-            println("Take one down and pass it around, " ^ toStr(num - 1) ^ " bottle of beer on the wall.");
+            println("Take one down and pass it around, " ^ toStr(x - 1) ^ " bottle of beer on the wall.");
             nintetyNine(x-1);
          }
          else{
-            println("Take one down and pass it around, " ^ toStr(num - 1) ^ " bottles of beer on the wall.");
+            println("Take one down and pass it around, " ^ toStr(x - 1) ^ " bottles of beer on the wall.");
             nintetyNine(x-1);
          }
       }

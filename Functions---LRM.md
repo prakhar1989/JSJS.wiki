@@ -92,6 +92,9 @@ and funcType = primitiveType list * primitiveType
 ```ocaml
 primitive:
 | LPAREN args RPAREN THINARROW primitive  { TFun($2, $5) }
+
+args:
+    | args = separated_list(COMMA, primitive) { args }
 ```
 
 

@@ -72,7 +72,7 @@ In general, a function type is a list of input argument types (optional) and ret
 When assigning an identifier to a /\ expression using the `val` keyword, annotating the identifier with the function type is optional, just like type specifiers for all other expressions.
 ```scala
 // function type explicitly specified
-val cube : (num) -> num = /\(x) => x * x * x ;  
+val cube : (num) -> num = /\(x : num) : num => x * x * x ;  
 
 // function type of val not annotated
 val whatDoYouKnow = /\(name : string) : string => {

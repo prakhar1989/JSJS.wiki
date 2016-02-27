@@ -25,6 +25,7 @@ func_decl = {
 };;
 ```
 
+## Blocks
 A block is a list of several expressions enclosed in curly braces. The entire block is executed in the order in which expressions appear and the value of the last expression is returned. In JSJS, blocks are encountered inside of if-then-else statements and function definitions.
 
 ```ocaml

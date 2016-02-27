@@ -15,15 +15,15 @@
 | `'abc' + '123'` | `"abc" ^ "123"` |
 | `'abc'.length` | `String.length("abc")` |
 
-## Data Structures
+## Maps
 | JS | JSJS |
 |----|------|
-|  | Map.set(map, "foo", "1"); |
+| `x["foo"] = "1";` | `Map.set(map, "foo", "1");` |
+| `x["bar"] = "2";` | `Map.set(map, "bar", "2");` |
 
 ## Functions
 | JS | JSJS |
 |----|------|
-| `function add(x,y) { return x + y; }` | TBD |
 | `function(x,y) { return x + y; }` | `/\(x : num, y : num) : num => x+y;` |
 | `List.map(function(x) { return x*x; }, [1, 2, 3, 4]);` | `List.map((/\(x : num) : num => x * x ), [1, 2, 3, 4]);` | 
 | `Math.max(3, 4)` | `Math.max(3, 4)` |

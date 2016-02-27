@@ -132,7 +132,7 @@ Following is the chart of operator precedence.
 ^, &&, ||
 =
 ```
-The following OCAML code defines the operator precedence of for our parser. The precedence increases from top to bottom which means that operators on the bottom are always executed first.
+The following OCAML code defines the operator precedence along with their associativity for our parser. The precedence increases from top to bottom which means that operators on the bottom are always executed first.
 ```ocaml
 %right ASSIGN
 %left CARET AND OR

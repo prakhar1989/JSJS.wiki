@@ -12,4 +12,4 @@ if x > y
 then { print(x); x; }
 else { print(y); y; }
 ```
-The curly braces in then and else blocks are required only if the blocks consist of more than one expression and are optional otherwise. They are accordingly handled in the grammar as well.
+The curly braces in then and else blocks are required only if the blocks consist of more than one expression but are optional otherwise. They are accordingly handled in the grammar as well.

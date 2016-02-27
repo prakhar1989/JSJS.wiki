@@ -27,8 +27,17 @@ The `string` type in JSJS is used to represent textual data and corresponds to t
 The `bool` type in JSJS represents a logical entity and can have two values: `true`, and `false`.
 
 ##### Unit
+Unit, written `unit`, is a built-in type that has only one value. It is mostly used for functions that causes side effects and have no useful return value.
+
+Unit is also used for interopability with functions in Go that has no return value at all. For example, the JSJS expression below would have the type `string -> unit` in JSJS. 
+```scala
+val nothing = /\(x: string): unit => print(x)
+```
+The literal `unit` has the type `unit`.
 
 
-Composite Types
-Generic Types
-Function Types
+#### Composite Types
+
+#### Generic Types
+
+#### Function Types

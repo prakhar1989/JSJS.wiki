@@ -136,14 +136,19 @@ type primitiveType =
 #### Type Declarations
 Type annotations of all expressions (except functions) are optional. The type system *infers* the type of the expression from the expression on the right and assigns that type to the val on left. 
 
-*Grammar*:
+*Grammar*
 ```ocaml
 assigns:
-    | VAL ID COLON primitive ASSIGN expr       { Assign($2, $4, $6) }
-    | VAL ID ASSIGN expr                       { Assign($2, TSome, $4) }
+  | VAL ID COLON primitive ASSIGN expr       { Assign($2, $4, $6) }
+  | VAL ID ASSIGN expr                       { Assign($2, TSome, $4) }
 ```
 
-*Examples*:
+*AST*
+```ocaml
+type expr = 
+  | Assign of string * primitiveType * expr 
+```
+*Examples*
 ```scala
 // explicit type definition
 val name : string = "Foobar"; 

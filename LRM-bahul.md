@@ -193,3 +193,26 @@ kv_pair:
 // A map literal with key as a number and value as a list of strings.
 { 1: ["One", "Uno"], 2: ["Two", "Dos"], 3: ["Three", "Tres"] }
 ```
+
+##Operators
+
+The following operators are reserved lexical elements in the language. See the expression and operators
+section for more detail on their defined behavior
+
+|Character|Token|
+|---------|-----|
+| `'+'` | `{ PLUS }`|
+| `'-'` | `{ MINUS }`|
+| `'*'` | `{ MULTIPLY }`|
+| `'/'` | `{ DIVIDE }`|
+| `'%'` | `{ MODULUS }`|
+| `'^'` | `{ CARET }`|
+| `'<'` | `{ LT }`|
+| `'<='` | `{ LTE }`|
+| `'>'` | `{ GT }`|
+| `'>='` | `{ GTE }`|
+| `'=='` | `{ EQUALS }`|
+| `'='` | `{ ASSIGN }`|
+| `'!'` | `{ NOT }`|
+| `'&&'` | `{ AND }`|
+| `'||'` | `{ OR }`|

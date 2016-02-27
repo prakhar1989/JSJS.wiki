@@ -27,6 +27,7 @@
 | `function(x,y) { return x + y; }` | `/\(x : num, y : num) : num => x+y;` |
 | `List.map(function(x) { return x*x; }, [1, 2, 3, 4]);` | `List.map((/\(x : num) : num => x * x ), [1, 2, 3, 4]);` | 
 | `Math.max(3, 4)` | `Math.max(3, 4)` |
+| `var filter = function(f, xs) { ... }` | `val filter = /\(f: (num) -> bool, xs: list num): list num => { ... }` |
 
 ## Assignments
 | JS | JSJS |

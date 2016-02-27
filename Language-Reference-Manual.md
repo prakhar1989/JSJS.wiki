@@ -1,4 +1,4 @@
-* Types
+* ~~Types~~
    * Primitive Types and Values
    * Composite Types
    * Generic Types

@@ -96,6 +96,3 @@ primitive:
 args:
 | args = separated_list(COMMA, primitive) { args }
 ```
-
-
-### Polymorphic Functions

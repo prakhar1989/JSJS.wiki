@@ -30,6 +30,12 @@ A block is a list of several expressions enclosed in curly braces. The entire bl
 ```ocaml
 block:
     | LBRACE expr_list RBRACE                 { $2 }
+
+expr_list:
+    | exprs = nonempty_list(delimited_expr)   { exprs }
+
+delimited_expr:
+    | expr SEMICOLON                          { $1 }
 ```
 
 ## if-then-else

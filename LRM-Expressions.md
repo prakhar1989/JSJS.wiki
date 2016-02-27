@@ -1,6 +1,11 @@
 ## Expressions
-Everything in JSJS is an expression. These expressions are composed of identifiers, operators, literals and function calls. Following is an exhaustive list of different types of expressions in JSJS:
+Everything in JSJS is an expression. Accordingly, an entire JSJS program can be defined as a list of expressions.
+```ocaml
+program:
+    | expr_list EOF                           { $1 }
+```
 
+All these expressions are composed of identifiers, operators, literals and function calls. Following is an exhaustive list of different types of expressions in JSJS:
 ```ocaml
 type expr = 
   | Binop of expr * op * expr

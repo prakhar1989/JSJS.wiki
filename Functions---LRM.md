@@ -81,18 +81,48 @@ val whatDoYouKnow = /\(name : string) : string => {
   else "Something" ;
 } ;
 ```
-*AST*
+*AST:*
 ```ocaml
 type primitiveType = 
 | TFun of funcType
 and funcType = primitiveType list * primitiveType
 ```
 
-*Grammar*
+*Grammar:*
 ```ocaml
 primitive:
 | LPAREN args RPAREN THINARROW primitive  { TFun($2, $5) }
 
 args:
 | args = separated_list(COMMA, primitive) { args }
+```
+
+## Function Calls and Usage
+Functions are called by invoking the name of the function and passing it actual arguments. These arguments can be any kind of expressions.  
+Every function call is itself an expression, and evaluates to a value which has a type (the return type of function).
+```scala
+// function called with a numeric literal
+val sq5 = sq(5)
+
+// function called with an expression
+val x = 8;
+val y : num = sq(x);
+val z = cube(x + y);
+
+// function called with a function as an argument
+val addOne = /\(x : num) : num => x + 1;
+val addOneSqr = /\(f: (num) -> num, g: (num) -> num, x : num) : num => f(g(x)); 
+val result = addOneSqr(sq, addOne, 8);
+```
+
+*AST:*
+```ocaml
+type expr = 
+| Call of string * expr list
+```
+
+*Grammar:*
+```ocaml
+expr:
+| ID LPAREN actuals_opt RPAREN              { Call($1, $3) }
 ```

@@ -39,10 +39,25 @@ The literal `unit` has the type `unit`.
 There are two primary composite types in JSJS
 
 ##### Lists
-Like other functional programming languages, Lists are the fundamental data structures in JSJS. They serve as the primary basis of storing more than one related values together. The type signature of a list is `list T` where `T` is one of the other types - either primitive or composite. Here are a few examples of defining list types -
+Like other functional programming languages, Lists are the fundamental data structures in JSJS. They serve as the primary basis of storing one or more related values together. The type signature of a list is `list T` where `T` is one of the other types - either primitive or composite. Here are a few examples of defining list types -
 - `list num`
 - `list string`
 - `list list bool`
+
+Lists in JSJS are homogenous, i.e they can contain only one type of data. A list whose type is declared as `list num` can only store elements of `num` type. Lists can also contain other lists which have a type `list list T`.
+
+##### Maps
+Maps is another important data structure in JSJS and is treated as a first-class citizen. Since JSJS compiles down to Javascript where Maps (called objects) are used extremely liberally, Javascript programmers will feel right at home in accessing this useful data structure with as much ease as they are used to. Map types follow a different syntax for declaration: `<T: U>` where `T`is the type of the key and `U` is the type of the value stored in the Map. Example declarations of Maps are - 
+```
+// simple maps
+val names : <string: num> = { ... }
+val friends : <string: list num> = { ... }
+
+// nested maps
+val people : <string: <string: bool>> = { ... }
+```
+Like lists, Maps in JSJS are homogenous. Like other strongly typed languages, the keys of a map should have the same type and so should the values.
+
 
 #### Generic Types
 

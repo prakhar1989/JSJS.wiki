@@ -1,5 +1,5 @@
 ## Operators
-JSJS supports various operators for different data types. Broadly, JSJS includes Arithmetic Operators, Relational Operators, Boolean operators, Assignment Operator and String Operator. While most of these are binary operators, some are unary operators as well. 
+JSJS supports various operators for different data types. Broadly, JSJS includes Arithmetic Operators, Relational Operators, Boolean operators, Assignment Operator and String Operator. While most of these are binary operators, some are unary. 
 ```ocaml
   | Binop of expr * op * expr
   | Unop of op * expr
@@ -106,7 +106,7 @@ JSJS supports three boolean operators: `&&, ||, !. `&&` and `||` act on two oper
    ```
 
 ## Assignment Operator
-The assignment operator is used to assign a value to a constant. The value of the expression on the right side is executed and assigned to the constant on the left hand side of the assignment operator.
+The assignment operator is used to assign a value to an identifier. The value of the expression on the right side is evaluated and assigned to the identifier on the left hand side.
 ```scala
 val x : num = 5 + 3;
 val y : string = "abc" ^ "def";
@@ -121,7 +121,7 @@ x ^ y
 ```
 
 ## Operator precedence
-JSJS defines a precedence order in which operations are performed when more than one operators are present in a single expression. The operators sharing the same precedence are executed according to their associativity. Operators which are left associative are executed from left to right. Similarly, right associative operators are executed from right to left. In JSJS, all operators are left associative except for the assign(=) operator. 
+JSJS defines a precedence order in which operations are performed when more than one operators are present in a single expression. The operators sharing the same precedence are evaluated according to their associativity. Operators which are left associative are evaluated from left to right. Similarly, right associative operators are evaluated from right to left. In JSJS, all operators are left associative except for the assign(=) operator. 
 Following is the chart of operator precedence.
 
 ```scala
@@ -132,7 +132,7 @@ Following is the chart of operator precedence.
 ^, &&, ||
 =
 ```
-The following OCAML code defines the operator precedence along with their associativity for our parser. The precedence increases from top to bottom which means that operators on the bottom are always executed first.
+The following OCAML code defines the operator precedence along with their associativity for our parser. The precedence increases from top to bottom which means that operators on the bottom are always evaluated first.
 ```ocaml
 %right ASSIGN
 %left CARET AND OR

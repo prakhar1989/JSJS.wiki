@@ -58,7 +58,32 @@ val people : <string: <string: bool>> = { ... }
 ```
 Like lists, Maps in JSJS are homogenous. Like other strongly typed languages, the keys of a map should have the same type and so should the values.
 
+#### Function Types
+
 
 #### Generic Types
+JSJS also supports polymorphic types. Polymorphic function types can contain of type variables. These are like placeholders for the types used when applying the polymorphic function. A type variable has to be defined by an uppercase single letter. 
+```scala
+val map = /\(f: T -> U, xs: list T): list U => {
+ // ...
+}
+```
 
-#### Function Types
+#### Type Declarations
+Type annotations of all expressions (except functions) are optional. The type system *infers* the type of the expression from the expression on the right and assigns that type to the val on left. 
+
+```scala
+// explicit type definition
+val name : string = "Foobar"; 
+
+// types are optional and count is assigned the `num` type.
+val count = 10 + 20;
+
+// wrong type annotations will raise type mismatch errors
+val happy? : bool = "string1" ^ " " ^ "string2";
+
+// functions need an explicit type declaration
+val square = /\(x: num, y: num): num => x * y;
+```
+
+

@@ -29,20 +29,58 @@ Identifiers are sequences of characters used for naming JSJS entities. All ident
 ###Value and Function Identifiers
 Valid identifier characters for values and functions include ASCII letters, decimal digits, underscore character and the '?' character. The first character must be a small case alphabetic character. The '?' character can only be used as the last character of the identifier.  
 
-`id = ['a'-'z'] ['a'-'z' 'A'-'Z' '0'-'9' '_']* ['?']?`
+*Regular Expression*:
+```ocaml
+id = ['a'-'z'] ['a'-'z' 'A'-'Z' '0'-'9' '_']* ['?']?
+```
+
+*Example*:
+```scala
+// Valid Identifiers for values and functions
+x
+age
+totalAmount
+total_amount
+isEmpty?
+person1
+
+// Invalid Identifiers for values and functions
+X
+1person
+is?Empty
+&name
+```
 
 ###Module Identifiers
 
 Valid identifier characters for modules include only ASCII letters. The first character must be an upper case alphabetic character. 
 
-`module = ['A'-'Z'] ['a'-'z' 'A'-'Z']+`
+*Regular Expression*:
+```ocaml
+module = ['A'-'Z'] ['a'-'z' 'A'-'Z']+
+```
+
+*Example*:
+```scala
+// Valid Identifiers for modules
+List
+StringMap
+HashSet
+
+// Invalid Identifiers for modules
+stringMap
+hash_set
+&list
+```
 
 ##Keywords
 
 Keywords are special identifiers reserved for use as part of the programming language itself. You cannot use
 them for any other purpose. JSJS recognizes the following keywords:
 
-`val, if, then, else, num, bool, string, unit, true, false, list`
+```ocaml
+val, if, then, else, num, bool, string, unit, true, false, list
+```
 
 ##Separators
 

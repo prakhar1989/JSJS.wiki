@@ -44,7 +44,45 @@ begintest("test/menhir-test.txt")
 
 Once we started work on the remaining portions of the compiler (typechecker and codegen), we started writing integration tests to test the compiler end-to-end. Though we did not follow test-driven development in the usual style, we followed every feature commit with a thorough set of test cases. At the time of this writing, our compiler has 110 test cases which check each aspect of the compiler. 
 
-The following is a list of test-cases that we have written. As it can be seen, the names of the files have been kept descriptive for each feature they stand for. 
+The following is a list of test-cases that we have written. As it can be seen, the names of the files have been kept descriptive for each feature they stand for. The sections below give a rough outline of a few test cases that were added in the test suite. The complete list of all the test cases are given below -
+ 
+- *Literals*
+  - declaration of literals of all types.
+  - assignment of literals.
+  - ...
+
+- *Functions*
+  - function declaration.
+  - passing functions as arguments.
+  - function calls.
+  - recursive function calls.
+  - generic functions
+  -  ...
+
+- *Type System*
+  - annotating types explicitly
+  - incorrect number of function arguments check. 
+  - incorrect type of function arguments.
+  - type check of primary type expressions.
+  - type check of composite type expressions.
+  -  ...
+
+- *Maps*
+  - Adding an element gives a new map
+  - Only a key of valid type should be allowed
+  - Deleting the key from the map gives a new map
+  - ...
+
+- *List*
+  - List standard library functions work as expected
+  - List concat works only with correct types
+  - List equality on lists containing the same elements
+  - ... 
+
+
+#### Testcases
+
+A list of all test-cases
 
 ```
 λ make run-test

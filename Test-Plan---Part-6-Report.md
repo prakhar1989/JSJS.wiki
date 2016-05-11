@@ -192,7 +192,9 @@ The testing scripts used for unit and integration testing are copied in the appe
 
 #### Source to Target
 
-*GCD*
+**GCD**
+
+Below is a example codegen output of the GCD program written in JSJS.
 
 JSJS -> 
 ```scala
@@ -478,3 +480,7 @@ let gcd42828 = (function(a96344,b37922) { return ((function() { return (function
     })() })()) });
 print_num(gcd42828(12.,8.))
 ```
+
+### Testing Roles
+
+Prakhar wrote the testing infrastructure for both unit and integration tests including test reporting, file structure, automation and Travis CI setup. Gaurang and Bahul worked on writing out test cases for the type-checker and lastly, Ayush worked on testing plan and testing out the standard library.

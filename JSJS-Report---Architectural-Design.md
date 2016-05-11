@@ -25,7 +25,7 @@ The semantic analyzer is the most sophisticated component of the JSJS compiler. 
 
 ### Hindley - Milner Type Inference
 Hindley - Milner Type Inference or Algorithm W is an algorithm which has the ability to deduce the type of a given program AST without the need of any annotations or information provided by the programmer about the types involved.  
-The type inference algorithm we have implemented for JSJS infers all types in the AST with the following 4 steps:
+The type inference algorithm we have implemented in JSJS infers all types in the AST of an expression with the following 4 steps:
 - **Annotate**  
 In this step, we either annotate each expression and sub-expression in the AST with any type annotations that the programmer provides, or with a new placeholder type to be unified or resolved later.
 
@@ -35,16 +35,24 @@ If we have 3 placeholder types `C`, `B` and `A` associated with `x + y`, `x` and
 
 Once we have the constraints ready, we pass these list of constraints to the Type Unification Algorithm, which comprises of 2 steps, substitute and unify.
 
-- **Substitute**
-In this step we take a substitution rule that tells us to replace all occurrences of type placeholder x with u, in t. We are required to apply this substitution to t recursively, so if t is a composite type that contains multiple occurrences of x then at every position of x, a u is to be substituted. We apply the substitutions at the list of 
+- **Substitute**  
+In this step we take a substitution rule that tells us to replace all occurrences of type placeholder x with u, in a primitive type t. We are required to apply this substitution to t recursively, so if t is a composite type that contains multiple occurrences of x then at every occurrence of x, a u is to be substituted. We apply the substitutions to the list of constraints, folding from right to left.
 
-- **Unify**
+- **Unification**  
+Type unification is done using 2 mutually recursive methods, `unify` and `unify_one`.
+    - Unify: The unify function takes a bunch of constraints it obtained from the collect method and turns them into substitutions. Since constraints on the right have more precedence we start from the rightmost constraint and unify it by calling the unify_one function. unify_one transforms the constraint to a substitution.
+    - Unify One: In this method, a constraint is converted to a substitution using type unification rules.  
 
+Using these 2 steps, we infer all the types when we unify all the constraints in the list passed from the Collect step.
 
-
-
+If the unification passes for all constraints, the program is semantically correct. We then pass the AST with all inferred types to code generation. Inferring all types correctly using HMTI is a mechanism to type check the program correctly, as type information is not useful in code generation to Javascript.
 
 ### Codegen: 
+Using this component of the compiler, we generate Javascript code from the AST of the program. Since Javascript is an **untyped** language we don't need any of the inferred type information for code generation.  
+Translating JSJS to JS requires some tricks in code generation because we implemented have JSJS as a completely expression oriented language.  
 
+In JS, `if-else` is a statement, but in JSJS `if-then-else` is an expression. The same applies with blocks as well. To deal with this, we wrap all our `if-then-else` and blocks within anonymous function calls, so that they always return a result. 
+
+Another issue with noticed with doing a naive Javascript translation was Javascript's inconsistent scoping rules. In Javascript, 2 types of declarations are allowed, `let` and `var`.
 
 

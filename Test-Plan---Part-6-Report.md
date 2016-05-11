@@ -79,6 +79,22 @@ The following is a list of test-cases that we have written. As it can be seen, t
   - List equality on lists containing the same elements
   - ... 
 
+#### Automation
+The test suite is automated and is written in OCaml. It works by simply looking at format of the `jsjs` file, compiles it and finally runs it with Node.js. If the file starts with `pass` the test-runner expects the code to compile and produce output as given in the corresponding `.out` file. Instead, if the test starts with `pass`, the file is expected to not compile and generate a warning message as given in the corresponding output file. 
+
+Here's a sample output of the test-cases -
+
+```
+    Test Summary
+    -------------------------
+    All testcases complete.
+    Total Testcases : 110
+    Total Passing   : 110
+    Total Failed    : 0
+    Execution time  : 0.123073s
+```
+
+Lastly, we also have continuous integration with Travis CI setup that automatically checks and runs all our test cases whenever a commit is pushed or a pull-request is opened on our repository. 
 
 #### Testcases
 
